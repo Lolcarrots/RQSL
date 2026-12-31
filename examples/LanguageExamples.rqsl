@@ -1,0 +1,3092 @@
+token:
+\[
+\mathfrak{XTO}, \mathcal{YTO}, \mathrm{a}, \mathrm{b}, \mathrm{c}, \mathit{adtvq}, \mathit{adtvn}, \mathit{adtvr}, \mathit{adtvc}, \mathrm{AdLaN}, \mathrm{AdLaM}
+\]
+seed(42)
+# The sampled outputs (draws from a distribution) are fixed by seed(42).
+# When no seed is named, the default seed of 1 is used
+string:
+\[
+B = \text{1 2 3 4 5 6}
+\]
+string:
+\[
+b = \text{7 8 9}
+\]
+template:
+\[
+j = \textrm{$Q$ $r$}
+\]
+describe:
+\[
+Q \in \textsf{Int}
+\]
+describe:
+\[
+r \in \textsf{Int}
+\]
+list:
+\[
+C = (B,B,b)
+\]
+list:
+\[
+P = (C,C,C)
+\]
+list:
+\[
+A = \lbrace \operatorname{scan}(P_{\small{idx},\small{3}},j)_{\small{idx}} \rbrace
+\]
+list:
+\[
+w = \lbrace \operatorname{scan}(P_{\small{idx},\small{3}},j) \rbrace
+\]
+list:
+\[
+h = \operatorname{scan}(P_{\small{1},\small{3}},j)
+\]
+list:
+\[
+g = \lbrace \operatorname{scan}(P_{\small{idx},\small{idx2}},j) \rbrace_{\small{idx}}
+\]
+list:
+\[
+u = \lbrace \operatorname{scan}(C_{\small{idx}},j)_{\small{idx}} \rbrace
+\]
+list:
+\[
+y = \bold{(} \operatorname{scan}(C_{\small{idx}},j) \bold{)}
+\]
+list:
+\[
+x = \bold{(} \operatorname{scan}(C_{\small{idx}},j)_{\small{idx}} \bold{)}
+\]
+list:
+\[
+k = \bold{(} \operatorname{scan}(P_{\small{idx},\small{idx2}},j)_{\small{idx}} \bold{)}
+\]
+list:
+\[
+v = \bold{(} \operatorname{scan}(P_{\small{idx},\small{idx2}},j) \bold{)}
+\]
+list:
+\[
+o = \bold{(} \operatorname{revscan}(P_{\small{idx},\small{idx2}},j) \bold{)}
+\]
+list:
+\[
+S = \lbrace \operatorname{revscan}(P_{\small{idx},\small{idx2}},j) \mid P_{\small{idx},\small{idx2}} \neq 5 \rbrace_{\small{idx}}
+\]
+graph:
+\[
+\mathscr{H} = \bold{\lbrace} \overparen{C \colon 1} \to \overparen{C \colon 2}, \overparen{C \colon 2} \xrightarrow{2} \overparen{b \colon 1}, \overparen{\mathbf{K} \colon 1} \to \overparen{b \colon 1}, \overparen{\mathbf{K} \colon 2} \xrightarrow{\frac{5}{2}} \overparen{b \colon 1} \bold{\rbrace}
+\]
+graph:
+\[
+\mathbf{K} = \bold{\lbrace} \overparen{\mathbf{V} \colon 1} \xrightarrow{0.2} \overparen{b \colon 1} \bold{\rbrace}
+\]
+graph:
+\[
+\mathbf{V} = \bold{\lbrace} \overparen{C \colon 1} \xrightarrow{4.2} \overparen{P \colon 1}, \overparen{C \colon 2} \xrightarrow{5.4} \overparen{P \colon 2}, \overparen{C \colon 3} \xrightarrow{1.5} \overparen{P \colon 3} \bold{\rbrace}
+\]
+list:
+\[
+\mathsf{p} = (\mathscr{H}, 6, \text{hello!!!}, b)
+\]
+string:
+\[
+\mathtt{a} = \text{test dog cat duck 2 test t3st test test}
+\]
+list:
+\[
+\mathtt{b} = \operatorname{scan}(\mathtt{a},\mathtt{c})
+\]
+list:
+\[
+\mathscr{J} = \operatorname{revscan}(\mathtt{a},\mathtt{c})
+\]
+template:
+\[
+\mathtt{c} = \textrm{$\mathtt{l}$}
+\]
+template:
+\[
+\mathfrak{N} = \textrm{$\mathtt{l}$ $\mathfrak{a}$}
+\]
+describe:
+\[
+\mathfrak{a} \in \textsf{Word}
+\]
+describe:
+\[
+\mathfrak{a} \notin \varnothing
+\]
+list:
+\[
+\mathrm{f} = \lbrace \operatorname{translate}(\mathtt{b}_{\small{idx}},\mathtt{c})_{\small{idx}} \rbrace
+\]
+list:
+\[
+\mathfrak{E} = \lbrace \operatorname{translate}(\mathscr{J}_{\small{idx}},\mathtt{c})_{\small{idx}} \rbrace
+\]
+list:
+\[
+\mathfrak{m} = \lbrace \operatorname{translate}((\mathscr{J}_{\small{idx},\small{1}}, \text{end}), \mathfrak{N}) \rbrace
+\]
+list:
+\[
+\mathbf{\delta} = \operatorname{scan}(\mathtt{a},\mathcal{C})
+\]
+template:
+\[
+\mathcal{C} = \textrm{$\mathbf{\j}$}
+\]
+template:
+\[
+\mathit{N} = \textrm{$\mathit{\Psi}$}
+\]
+list:
+\[
+\mathrm{Y} = (4,5,\text{w0 a a a},\text{A3},\text{q})
+\]
+list:
+\[
+\mathrm{B} = \lbrace \operatorname{translate}(\mathrm{Y}_{\small{idx}},\mathcal{C})_{\small{idx}} \rbrace
+\]
+token:
+\[
+\mathtt{k},\mathtt{l}, \mathbf{\j}, \mathit{\Psi}, \mathsf{\Gamma}, \mathbf{\AE}, \mathtt{h}
+\]
+describe:
+\[
+\mathbf{\AE} \in \bullet
+\]
+describe:
+\[
+\mathit{\Psi} \in \bullet
+\]
+template:
+\[
+\mathbf{\$\$\$} = \textrm{Y $\mathsf{\Gamma}$}
+\]
+list:
+\[
+\mathbf{\xi} = (10,\text{U},7,9,65)
+\]
+list:
+\[
+\mathrm{XiTail} = \lbrace \mathbf{\xi}_{(\small{idx} > 2)} \rbrace
+\]
+list:
+\[
+\mathbf{\bigstar} = (\text{1324}, \text{Y 24317}, \text{Y 243197}, \text{Y 794231}, \text{794231}, \text{Y 294731}, \text{Y 9564231}, \text{Y 7654213}, \text{Y 6542139}, \text{Y 6542z139}, \text{Y 7654213 Y 792431})
+\]
+list:
+\[
+\mathbf{\textdbend} = \bold{(} \operatorname{scan}(\mathbf{\bigstar}_{\small{idx}},\mathbf{\$\$\$}) \bold{)}_{\small{idx}}
+\]
+describe:
+\[
+\mathtt{z} \colonequals \begin{tabular}{|l} \mathtt{k},\mathtt{l}, \mathbf{\j}, \mathit{\Psi}, \mathsf{\Gamma}, \mathbf{\AE}, \mathtt{h} \\ \hline \mathtt{k} \in \textsf{Word} \\ \mathbf{\AE} \in (\#(\mathtt{h}) = 2) \\ \mathtt{h} \in \mathrm{XiTail}_{\small{\bullet}} \\ \mathtt{h} \in \textsf{Unshared} \\ \mathit{\Psi} \in (\#(\mathbf{\j})=2) \\ ((\mathsf{\Gamma} \in (((1 \merge 3) \merge (2 \merge 4)) \merge \mathbf{\AE})) \land (\mathsf{\Gamma} \in \textsf{Int})) \\ \mathtt{l} \in (\#(\mathtt{k})<3) \\ \mathtt{l} \notin \varnothing \\ ((\mathbf{\j} \in \textsf{Word}) \oplus ((\mathbf{\j} \in \textsf{Word}) \merge (\mathbf{\j} \in \textsf{Int}))) \end{tabular}
+\]
+list:
+\[
+\mathbf{\varkappa} = (\text{a v1}, \text{1 1}, \text{www www}, \text{a45 a6}, \text{a6 a6})
+\]
+string:
+\[
+\mathfrak{r} = \text{eeeeeee wwwwwww qqqqqqq aaaaaaa bbbbbbb zzzzzzz}
+\]
+template:
+\[
+\mathfrak{O} = \textrm{$\mathtt{k}$}
+\]
+list:
+\[
+\mathfrak{V} = \operatorname{revscan}_{1}^{3}(\mathfrak{r},\mathfrak{O})
+\]
+list:
+\[
+\mathfrak{k} = \operatorname{scan}_{1}^{3}(\mathfrak{r},\mathfrak{O})
+\]
+graph:
+\[
+\mathbf{\Omicron} = \bold{\lbrace} \overparen{1 \colon 1} \xrightarrow{2} \overparen{2 \colon 1}, \overparen{3 \colon 1} \xrightarrow{3} \overparen{4 \colon 1} \bold{\rbrace}
+\]
+graph:
+\[
+\mathfrak{H} = \bold{\lbrace} \overparen{1 \colon 1} \xrightarrow{5} \overparen{2 \colon 1}, \overparen{3 \colon 1} \xrightarrow{5} \overparen{4 \colon 1}, \overparen{5 \colon 1} \xrightarrow{4} \overparen{6 \colon 1}, \overparen{5 \colon 1} \xrightarrow{2} \overparen{1 \colon 1} \bold{\rbrace}
+\]
+list:
+\[
+\mathbf{\Alpha} = (1,2,3)
+\]
+list:
+\[
+\mathfrak{D} = (\mathbf{\Omicron}, \mathfrak{H}, \mathbf{\Alpha})
+\]
+list:
+\[
+\mathit{\Chi} = \lbrace \mathfrak{D}_{\small{idx},\overbrack{weight}}, \mathfrak{D}_{(\small{idx2}>1),\overbrack{weight2}} \mid \mathfrak{D}_{\small{idx},\overbrack{weight}} \geq 3 \rbrace
+\]
+list:
+\[
+\mathit{\Kappa} = \lbrace \lbrace \mathfrak{D}_{\small{idx},\overbrack{weight}}, \mathfrak{D}_{(\small{idx2}>1),\overbrack{weight2}} \rbrace_{\small{idx}} \mid \mathfrak{D}_{\small{idx},\overbrack{weight}} \geq 3 \rbrace
+\]
+token:
+\[
+\mathit{A}, \mathit{B}, \mathit{C}, \mathit{D}, \mathit{E}, \mathit{G}, \mathit{op}, \mathit{pw}, \mathit{fn}, \mathit{opaction}, \mathit{pwaction}, \mathit{pwpair}, \mathit{mulaction}, \mathit{fnaction}, \mathbf{clear}, \mathbf{clearaction}, \mathtt{keep}
+\]
+template:
+\[
+\mathit{optemp} = \textrm{$\mathit{A}$ $\mathit{op}$ $\mathit{B}$}
+\]
+template:
+\[
+\mathit{fntemp} = \textrm{$\mathit{fn}$ $\mathit{A}$}
+\]
+template:
+\[
+\mathit{pwtemp} = \textrm{$\mathit{pw}$ $\mathit{C}$}
+\]
+template:
+\[
+\mathit{F} = \textrm{$\mathit{D}$ $\mathit{E}$}
+\]
+template:
+\[
+\mathbf{cleartemp} = \textrm{$\mathtt{keep}$ $\mathbf{clear}$}
+\]
+evaluator:
+\[
+\mathit{MiniCalc} \colonequals \begin{tabular}{|l} (\mathit{pwaction} \rightarrowtriangle \mathit{pwpair}) \prec \mathbf{clearaction} \prec \mathit{mulaction} \prec \mathit{opaction} \prec \mathit{fnaction} \\ \hline (\mathit{A} \in \textsf{Float}) \lor (\mathit{A} \in \textsf{Int}) \\ (\mathit{B} \in \textsf{Float}) \lor (\mathit{B} \in \textsf{Int}) \\ \mathit{C} \in (\#(\mathit{G}) = 2) \\ \mathit{G} \in \textsf{Unshared} \\ \mathit{G} \in (\textsf{Int} \oplus \textsf{Float}) \\ \mathit{G} \in \textsf{Alone} \\ (\mathit{D} \in \textsf{Int}) \lor (\mathit{D} \in \textsf{Float}) \\ (\mathit{E} \in \textsf{Int}) \lor (\mathit{E} \in \textsf{Float}) \\ (\mathit{op} \in \text{+}) \lor (\mathit{op} \in \text{-}) \\ \mathit{pw} \in \text{^} \\ \mathit{fn} \in \text{sqrt} \\ ((\mathbf{clear} \in \mathit{fn}) \oplus (\mathbf{clear} \in \mathit{op}) \oplus (\mathtt{keep} \in \mathit{pw})) \land (\mathbf{clear} \notin \textsf{Int}) \\ ((\mathtt{keep} \in \mathit{fn}) \oplus (\mathtt{keep} \in \mathit{op}) \oplus (\mathtt{keep} \in \mathit{pw})) \land (\mathtt{keep} \notin \textsf{Int}) \\ \mathit{pwaction} \Rsh \operatorname{concat}(\lfloor \mathit{D}^{\mathit{E}} \rceil, \text{ }) \\ \mathit{opaction} \Rsh \begin{cases} \lfloor (\mathit{A} + \mathit{B}) \rceil & \operatorname{if} (\mathit{op} = \text{+}) \\ \lfloor (\mathit{A} - \mathit{B}) \rceil & \operatorname{if} (\mathit{op} = \text{-}) \\ \varnothing & \operatorname{otherwise} \end{cases} \\ \mathit{fnaction} \Rsh \lfloor \sqrt{\mathit{A}} \rceil \\ \mathbf{clearaction} \Rsh \mathtt{keep} \\ \mathit{pwaction} \Mapsto \mathit{pwtemp} \\ \mathit{pwpair} \Mapsto \mathit{F} \\ \mathit{mulaction} \Mapsto \mathit{F} \\ \mathit{mulaction} \Rsh \mathit{D} \cdot \mathit{E} \\ \mathit{opaction} \Mapsto \mathit{optemp} \\ \mathit{fnaction} \Mapsto \mathit{fntemp} \\ \mathbf{clearaction} \Mapsto \mathbf{cleartemp} \end{tabular}
+\]
+token:
+\[
+\mathrm{t1},\mathrm{t2},\mathrm{a1},\mathrm{a2}, \mathbf{BrackAction}, \mathbf{InnerBrackAction}
+\]
+template:
+\[
+\mathrm{WordIntTemp} = \textrm{$\mathrm{t1}$}
+\]
+template:
+\[
+\mathrm{IntTemp} = \textrm{$\mathrm{t2}$}
+\]
+template:
+\[
+\mathtt{bracktemp} = \textrm{[$\mathrm{t4}$]}
+\]
+template:
+\[
+\mathtt{innerbracktemp} = \textrm{$\mathrm{t5}$}
+\]
+describe:
+\[
+\mathrm{t3} \in (\text{q} \oplus \text{e})
+\]
+describe:
+\[
+\mathrm{t4} \notin \varnothing
+\]
+describe:
+\[
+\mathrm{t4} \in \bullet
+\]
+describe:
+\[
+\mathrm{t5} \in ((\text{,} \merge (\textsf{Int} \oplus \mathrm{t3})) \oplus (\textsf{Int} \oplus \mathrm{t3}))
+\]
+describe:
+\[
+\mathbf{CommaRemoval} \in \mathtt{CommaTemp}
+\]
+describe:
+\[
+\mathrm{NoCom} \notin \varnothing
+\]
+describe:
+\[
+\mathrm{NoCom} \in \bullet
+\]
+describe:
+\[
+\mathrm{NoCom} \notin \text{,}
+\]
+template:
+\[
+\mathtt{CommaTemp} = \textrm{$\mathrm{NoCom}$}
+\]
+evaluator:
+\[
+\mathsf{LangScanTest} \colonequals \begin{tabular}{|l} (\mathbf{BrackAction}^{\blacktriangleleft} \rightarrowtriangle \mathbf{InnerBrackAction}^{\blacktriangleleft} \rightarrowtriangle \mathbf{CommaRemoval}^{\blacktriangleleft}) \prec \mathrm{a1} \prec \mathrm{a2}^{\blacktriangleleft} \\ \hline \mathrm{t1} \in (\textsf{Int} \merge \textsf{Word}) \\ \mathrm{t2} \in \textsf{Int} \\ \mathbf{CommaRemoval} \Mapsto \mathtt{CommaTemp} \\ \mathbf{BrackAction} \Rsh \begin{cases}{\text{@} \forall \mathrm{t5}} & {\operatorname{if} (\lnot(\#(\mathrm{t5}) = 0)\land (\#(\mathrm{NoCom})\neq100))} \\ {\text{#}} & {\operatorname{otherwise}}\end{cases} \\ \mathrm{a1} \Rsh \text{ 5 } \\ \mathrm{a2} \Rsh \text{ - } \\ \mathbf{BrackAction}_{20}^{25} \Mapsto \mathtt{bracktemp} \\ \mathbf{InnerBrackAction} \Mapsto \mathtt{innerbracktemp} \\ \mathrm{a1} \Mapsto \mathrm{WordIntTemp} \\ \mathrm{a2}_{2}^{50} \Mapsto \mathrm{IntTemp} \end{tabular} 
+\]
+string:
+\[
+\mathsf{LangScanTestString} = \text{a2 a3 a1 y 7 8 [1,5,,,,,,,,q]}
+\]
+list:
+\[
+\mathrm{savetest} = \operatorname{evalrec}(\mathsf{LangScanTest}, \mathsf{LangScanTestString})
+\]
+template:
+\[
+\mathtt{TranslateTest1} = \textrm{$\mathrm{t5}$ success!}
+\]
+template:
+\[
+\mathtt{TranslateTest2} = \textrm{$\mathrm{t1}$ success!}
+\]
+template:
+\[
+\mathtt{TranslateTest3} = \textrm{$\mathrm{t2}$ success!}
+\]
+list:
+\[
+\mathsf{TranslateTempList} = ((\mathtt{TranslateTest1}, \mathtt{TranslateTest2}, \mathtt{TranslateTest3}),(\mathbf{BrackAction}, \mathrm{a1}, \mathrm{a2}))
+\]
+list:
+\[
+\mathsf{TranslateTempList2} = \lbrace \bold{(} \begin{cases}{\operatorname{translate}(\mathrm{savetest}_{\small{2},\small{idx}},\mathtt{TranslateTest1})} & {\operatorname{if} (\mathrm{savetest}_{\small{4},\small{idx}}\ni\mathbf{BrackAction})} \\ {\operatorname{translate}(\mathrm{savetest}_{\small{2},\small{idx}},\mathtt{TranslateTest2})} & {\operatorname{if} (\mathrm{savetest}_{\small{4},\small{idx}}\ni\mathrm{a1})} \\ {\operatorname{translate}(\mathrm{savetest}_{\small{2},\small{idx}},\mathtt{TranslateTest3})} & {\operatorname{if} (\mathrm{savetest}_{\small{4},\small{idx}}\ni\mathrm{a2})} \\ {\text{nothing!}} & {\operatorname{otherwise}}\end{cases} \bold{)}_{\small{idx}} \rbrace
+\]
+data:
+write.json(\mathrm{savetest} -> "jsontestsave2.json")
+describe:
+\[
+\mathrm{AlphaTest} \in \textsf{Alpha}
+\]
+template:
+\[
+\mathtt{AlphaTemp} = \textrm{$\mathrm{AlphaTest}$}
+\]
+list:
+\[
+\mathtt{AlphaScan} = \operatorname{scan}(\text{hi hello! _2^3},\mathtt{AlphaTemp})
+\]
+string:
+\[
+\mathtt{stringtest} = \text{sqrt 300 - 9 + ^ 2 4 3}
+\]
+list:
+\[
+\mathfrak{Scan1} = \operatorname{scan}(\mathfrak{String1},\mathfrak{Template1})
+\]
+graph:
+\[
+\mathfrak{Graph1} = \bold{\lbrace} \overparen{\mathfrak{Template2} \colon 1} \to \overparen{\mathfrak{Template3} \colon 1}, \overparen{\mathfrak{Template3} \colon 1} \to \overparen{\mathfrak{Template4} \colon 1}, \overparen{\mathfrak{Template4} \colon 1} \to \overparen{\mathfrak{Template5} \colon 1} \bold{\rbrace}
+\]
+describe:
+\[
+\mathfrak{Token1} \in \textsf{Word}
+\]
+template:
+\[
+\mathfrak{Template1} = \textrm{$\mathfrak{Token1}$}
+\]
+template:
+\[
+\mathfrak{Template2} = \textrm{r$\mathfrak{Token1}$}
+\]
+template:
+\[
+\mathfrak{Template3} = \textrm{$\mathfrak{Token1}$e}
+\]
+template:
+\[
+\mathfrak{Template4} = \textrm{$\mathfrak{Token1}$}
+\]
+template:
+\[
+\mathfrak{Template5} = \textrm{$\mathfrak{Token1}$eeee}
+\]
+string:
+\[
+\mathfrak{String1} = \text{ee}
+\]
+\[
+\mathit{result1} = \iint_{0}^{1} (\mathit{xtest}^{2} + \mathit{ytest}^{2}) \mathrm{d}\mathit{xtest} \mathrm{d}\mathit{ytest}
+\]
+\[
+\mathit{lowertest0} = 0
+\]
+\[
+\mathit{uppertest1} = 1
+\]
+\[
+\mathit{result2} = \iint_{\mathit{lowertest0}}^{\mathit{uppertest1}} (\mathit{xtest}^{2} + \mathit{ytest}^{2}) \mathrm{d}\mathit{xtest} \mathrm{d}\mathit{ytest}
+\]
+\[
+\mathit{result3} = \iiint_{0}^{1} (\mathit{xtest} + \mathit{ytest} + \mathit{ztest}) \mathrm{d}\mathit{xtest} \mathrm{d}\mathit{ytest} \mathrm{d}\mathit{ztest}
+\]
+list:
+\[
+\mathfrak{Alist} = (2,4,6,8,10)
+\]
+graph:
+\[
+\mathsf{Z1} = \bold{\lbrace} \overparen{6 \colon 1} \xrightarrow{1.5} \overparen{8 \colon 1}, \overparen{\mathfrak{Alist} \colon 1} \xrightarrow{10} \overparen{b \colon 1}, \overparen{4 \colon 1} \to \overparen{3 \colon 1} \bold{\rbrace}
+\]
+graph:
+\[
+\mathscr{S1} = \bold{\lbrace} \overparen{3 \colon 1} \xrightarrow{11.2} \overparen{\mathfrak{Alist}_{\small{3}} \colon 1}, \overparen{3 \colon 1} \xrightarrow{-6} \overparen{9 \colon 1}, \overparen{\mathfrak{Alist}_{\small{3}} \colon 1} \xrightarrow{-2} \overparen{\mathsf{Z1}_{\overbrack{2}} \colon 1}, \overparen{\mathsf{Z1}_{\overbrack{2}} \colon 1} \to \overparen{3 \colon 1} \bold{\rbrace}
+\]
+\[
+\mathit{result4} = \oint_{(\overparen{3 \colon 1} \looparrowleft \overparen{\mathsf{Z1}_{\overbrack{2}} \colon 1}) \in \mathscr{S1}} \cos(\mathfrak{qtest}) \mathrm{d}\mathfrak{qtest}
+\]
+\[
+\mathit{result5} = \iint_{(\mathfrak{XTO}, \mathcal{YTO}) \in \mathfrak{Edef}} (\mathfrak{XTO}^{2} + \mathcal{YTO}^{2}) \mathrm{d}\mathfrak{XTO} \mathrm{d}\mathcal{YTO}
+\]
+describe.region:
+\[
+\mathfrak{Edef} \colonequals \begin{tabular}{|l} \mathfrak{XTO}, \mathcal{YTO} \\ \hline 1.8 < \mathfrak{XTO} < 3 \\ 0.2 \leq \mathcal{YTO} \leq 4 \end{tabular}
+\]
+token:
+\[
+\mathbf{\varsigma 1}, \mathsf{u 1}
+\]
+function(int,f64).int:
+\[
+\mathbf{Func1}(\mathds{SOME\,\,INT}, \mathds{SOME\,\,FLOAT}) = \begin{cases}{1} & {\operatorname{if} ((\mathds{SOME\,\,INT} + \mathds{SOME\,\,FLOAT}) = 3)} \\ {2} & {\operatorname{otherwise}}\end{cases}
+\]
+int:
+\[
+\mathsf{an\,\,int} = 23
+\]
+f64:
+\[
+\mathsf{a\,\,float} = 22.3
+\]
+describe:
+\[
+\mathtt{\Gamma\,\,Test\,\,Def} \colonequals \begin{tabular}{|l} \mathbf{\varsigma 1}, \mathsf{u 1} \\ \hline \mathbf{\varsigma 1} \in \textsf{Float} \\ \mathsf{u 1} \in \textsf{Int} \\ ((\mathbf{\varsigma 1} > 20) \land (\mathsf{u 1} < 20)) \oplus ((\mathsf{u 1} \neq \mathbf{\varsigma 1}) \land (\mathbf{\varsigma 1} \notin \lbrace \mathfrak{Alist}_{\small{idx}} \mid \mathfrak{Alist}_{\small{idx}} < 30 \rbrace)) \\ [1+1=2] \lor \lnot(\mathsf{u 1} = 23) \\ ([\lbrace \mathsf{u 1} \rbrace \subset \mathfrak{Alist}] = \bot) \end{tabular}
+\]
+
+list:
+\[
+\mathrm{X} = (2,4,4,4,5,5,7,9)
+\]
+list:
+\[
+\mathrm{Yl} = (1,2,3,4,5,6,7,8)
+\]
+list:
+\[
+\mathrm{Ydown} = (8,7,6,5,4,3,2,1)
+\]
+list:
+\[
+\mathrm{G1} = (1,2,3)
+\]
+list:
+\[
+\mathrm{G2} = (2,3,4)
+\]
+list:
+\[
+\mathrm{G3} = (8,9,10)
+\]
+list:
+\[
+\mathrm{Obs} = (10,20,30)
+\]
+list:
+\[
+\mathrm{Expd} = (15,15,30)
+\]
+list:
+\[
+\mathrm{D1} = (1,2,3,4,5,6,7,8,9,10)
+\]
+list:
+\[
+\mathrm{D2} = (0,0,1,1,0,1,0,1,1,1)
+\]
+
+f64:
+\[
+\mathit{varX} = \operatorname{Var}(\mathrm{X})
+\]
+f64:
+\[
+\mathit{medX} = \operatorname{median}(\mathrm{X})
+\]
+list:
+\[
+\mathit{modeX} = \operatorname{mode}(\mathrm{X})
+\]
+f64:
+\[
+\mathit{p50} = \operatorname{percentile}(\mathrm{X}, 50)
+\]
+f64:
+\[
+\mathit{p90} = \operatorname{percentile}(\mathrm{X}, 90)
+\]
+f64:
+\[
+\mathit{iqrX} = \operatorname{IQR}(\mathrm{X})
+\]
+f64:
+\[
+\mathit{skewX} = \operatorname{skewness}(\mathrm{X})
+\]
+f64:
+\[
+\mathit{kurtX} = \operatorname{kurtosis}(\mathrm{X})
+\]
+f64:
+\[
+\mathit{meanX} = \frac{\sum_{i=1}^{8} (\mathrm{X}_{\small{i}})}{\#(\mathrm{X})}
+\]
+f64:
+\[
+\mathit{zX} = \frac{9 - \mathit{meanX}}{\sqrt{\operatorname{Var}(\mathrm{X})}}
+\]
+
+f64:
+\[
+\mathit{varHigh} = \operatorname{Var}(\lbrace \mathrm{X}_{\small{idx}} \mid \mathrm{X}_{\small{idx}} > 4 \rbrace)
+\]
+int:
+\[
+\mathit{nHigh} = \#(\lbrace \mathrm{X}_{\small{idx}} \mid \mathrm{X}_{\small{idx}} > 4 \rbrace)
+\]
+
+f64:
+\[
+\mathit{covXY} = \operatorname{Cov}(\mathrm{X}, \mathrm{Yl})
+\]
+f64:
+\[
+\mathit{rXY} = \operatorname{Pearson}(\mathrm{X}, \mathrm{Yl})
+\]
+f64:
+\[
+\mathit{rXYd} = \operatorname{Pearson}(\mathrm{X}, \mathrm{Ydown})
+\]
+f64:
+\[
+\mathit{rhoXY} = \operatorname{Spearman}(\mathrm{X}, \mathrm{Yl})
+\]
+f64:
+\[
+\mathit{tauA} = \operatorname{KendallA}(\mathrm{X}, \mathrm{Yl})
+\]
+f64:
+\[
+\mathit{tauB} = \operatorname{KendallB}(\mathrm{X}, \mathrm{Yl})
+\]
+f64:
+\[
+\mathit{tauC} = \operatorname{KendallC}(\mathrm{X}, \mathrm{Yl})
+\]
+f64:
+\[
+\mathit{pXY} = \operatorname{pvalue}(\operatorname{Pearson}(\mathrm{X}, \mathrm{Yl}), \#(\mathrm{X}))
+\]
+
+f64:
+\[
+\mathit{chi1} = \operatorname{chisq}(\mathrm{Obs}, \mathrm{Expd})
+\]
+f64:
+\[
+\mathit{chi2} = \chi^{2}(\mathrm{Obs}, \mathrm{Expd})
+\]
+f64:
+\[
+\mathit{fstat} = \operatorname{ANOVA}(\mathrm{G1}, \mathrm{G2}, \mathrm{G3})
+\]
+f64:
+\[
+\mathit{fsmall} = \operatorname{ANOVA}(\mathrm{G1}, \mathrm{G2})
+\]
+f64:
+\[
+\mathit{pillai} = \operatorname{MANOVA}(\mathrm{G1}, \mathrm{G3})
+\]
+
+f64:
+\[
+\mathit{npdf0} = \operatorname{pdf}(0, \mathcal{N}(0, 1))
+\]
+f64:
+\[
+\mathit{ncdf0} = \operatorname{cdf}(0, \mathcal{N}(0, 1))
+\]
+dist:
+\[
+\mathrm{ND} = \mathcal{N}(10, 4)
+\]
+f64:
+\[
+\mathit{ncdf12} = \operatorname{cdf}(12, \mathrm{ND})
+\]
+f64:
+\[
+\mathit{updf} = \operatorname{pdf}(0.5, \mathcal{U}(0, 1))
+\]
+f64:
+\[
+\mathit{updf2} = \operatorname{pdf}(2, \mathcal{U}(0, 1))
+\]
+f64:
+\[
+\mathit{ecdf} = \operatorname{cdf}(2, \mathcal{E}(1))
+\]
+
+f64:
+\[
+\mathit{draw1} = \operatorname{sample}(\mathrm{ND})
+\]
+list:
+\[
+\mathrm{draws} = \operatorname{sample}(\mathcal{U}(0, 1), 5)
+\]
+int:
+\[
+\mathit{pick1} = \operatorname{sample}(\mathrm{D1})
+\]
+list:
+\[
+\mathrm{pick3} = \operatorname{sample}(\mathrm{D1}, 3)
+\]
+
+token:
+\[
+\mathrm{noise}, \mathrm{lam}
+\]
+describe:
+\[
+\mathrm{noise} \sim \mathcal{N}(100, 25)
+\]
+describe:
+\[
+\mathrm{lam} \sim \mathcal{P}(4)
+\]
+list:
+\[
+\mathrm{noisedraws} = \operatorname{sample}(\mathrm{noise}, 3)
+\]
+
+f64:
+\[
+\mathit{prHigh} = \Pr(\mathrm{D1}_{\small{idx}} > 5)
+\]
+f64:
+\[
+\mathit{prCond} = \Pr((\mathrm{D2}_{\small{idx}} = 1) \mid (\mathrm{D1}_{\small{idx}} > 5))
+\]
+f64:
+\[
+\mathit{prZero} = \Pr(\mathrm{D1}_{\small{idx}} > 100)
+\]
+
+list:
+\[
+\mathrm{LinAu} = (1, 2, 3)
+\]
+list:
+\[
+\mathrm{LinAv} = (4, 5, 6)
+\]
+
+list:
+\[
+\mathbf{LinAmat} = \begin{pmatrix} 2 & 1 & -1 \\ -3 & -1 & 2 \\ -2 & 1 & 2 \end{pmatrix}
+\]
+
+list:
+\[
+\mathrm{LinArhs} = (8, -11, -3)
+\]
+
+list:
+\[
+\mathrm{LinAw} = (1, 2, 3)
+\]
+list:
+\[
+\mathbf{LinAsub} = \begin{pmatrix} 1 & 0 \\ 0 & 1 \\ 0 & 0 \end{pmatrix}
+\]
+
+list:
+\[
+\mathrm{LinApt} = (1, 0, 0)
+\]
+list:
+\[
+\mathrm{LinAdirA} = (1, 1, 0)
+\]
+list:
+\[
+\mathrm{LinAdirB} = (0, 1, 1)
+\]
+
+list:
+\[
+\mathbf{LinAeye} = \mathbb{I}_{3}
+\]
+
+list:
+\[
+\mathrm{LinAcross} = \mathrm{LinAu} \bold{\times} \mathrm{LinAv}
+\]
+
+list:
+\[
+\mathbf{LinAinv} = \mathbf{LinAmat}^{-1}
+\]
+
+list:
+\[
+\mathrm{LinAsol} = \operatorname{solve}(\mathbf{LinAmat}, \mathrm{LinArhs})
+\]
+
+list:
+\[
+\mathbf{LinAker} = \ker(\mathbf{LinAmat})
+\]
+
+int:
+\[
+\mathrm{LinArank} = \operatorname{rank}(\mathbf{LinAmat})
+\]
+
+list:
+\[
+\mathrm{LinAproj} = \operatorname{proj}_{\mathbf{LinAsub}}(\mathrm{LinAw})
+\]
+
+list:
+\[
+\mathbf{LinArref} = \operatorname{rref}(\mathbf{LinAmat})
+\]
+
+list:
+\[
+\mathscr{LinAplane} = \operatorname{plane}(\mathrm{LinApt}, \mathrm{LinAdirA}, \mathrm{LinAdirB})
+\]
+
+graph:
+\[
+\mathscr{OdeNet} = \bold{\lbrace} \mathrm{OdeA} \xrightarrow{1.2} \mathrm{OdeB}, \mathrm{OdeC} \xrightarrow{0.7} \mathrm{OdeA}, \mathrm{OdeB} \xrightarrow{-0.4} \mathrm{OdeA}, \mathrm{OdeC} \xrightarrow{-0.6} \mathrm{OdeB} \bold{\rbrace}
+\]
+list:
+\[
+\mathrm{OdeA} = (63)
+\]
+list:
+\[
+\mathrm{OdeB} = (51)
+\]
+list:
+\[
+\mathrm{OdeC} = (45)
+\]
+describe:
+\[
+\mathtt{OdeXA} \in \textsf{Float}
+\]
+describe:
+\[
+\mathtt{OdeXB} \in \textsf{Float}
+\]
+describe:
+\[
+\mathtt{OdeXD} \in \textsf{Float}
+\]
+list:
+\[
+\mathtt{OdeD} = (31)
+\]
+system:
+\[
+\mathsf{OdeSys} \colonequals \begin{tabular}{|l} \mathtt{OdeXA}, \mathtt{OdeXB}, \mathtt{OdeXD} \\ \hline \mathtt{OdeXA}^{\prime} \leftharpoonup \mathscr{OdeNet}_{\overbrack{2}} \cdot \mathrm{OdeC}_{\small{1}} + \mathscr{OdeNet}_{\overbrack{3}} \cdot \mathtt{OdeXB} \\ \mathtt{OdeXB}^{\prime} \leftharpoonup \mathscr{OdeNet}_{\overbrack{1}} \cdot \mathtt{OdeXA} + \mathscr{OdeNet}_{\overbrack{4}} \cdot \mathrm{OdeC}_{\small{1}} \\ \mathtt{OdeXD}^{\prime} \leftharpoonup \mathscr{OdeNet}_{\overbrack{1}} \cdot (\mathscr{OdeNet}_{\overbrack{2}} \cdot \mathrm{OdeC}_{\small{1}} + \mathscr{OdeNet}_{\overbrack{3}} \cdot \mathtt{OdeXB}) + \mathscr{OdeNet}_{\overbrack{4}} \cdot \mathrm{OdeC}_{\small{1}} \end{tabular}
+\]
+# The values at t = 0, 4, 4.3, 7.3 and 8, by Radau with its default tolerances:
+# another method or tolerance moves the last digits.
+list:
+\[
+\mathrm{OdeRun} = \mathsf{OdeSys}((\mathtt{OdeXA} = \mathrm{OdeA}_{\small{1}}, \mathtt{OdeXB} = \mathrm{OdeB}_{\small{1}}, \mathtt{OdeXD} = \mathtt{OdeD}_{\small{1}}), (0, 4, 4.3, 7.3, 8))
+\]
+# Duplicates on purpose: \cup dedupes, \cap and \uplus do not.
+
+list:
+\[
+\mathrm{SetOpA} = (1,2,3,3,4)
+\]
+list:
+\[
+\mathrm{SetOpB} = (3,4,5)
+\]
+list:
+\[
+\mathrm{SetOpC} = (3,4)
+\]
+
+list:
+\[
+\mathrm{SetOpCap} = \mathrm{SetOpA} \cap \mathrm{SetOpB}
+\]
+list:
+\[
+\mathrm{SetOpCup} = \mathrm{SetOpA} \cup \mathrm{SetOpB}
+\]
+list:
+\[
+\mathrm{SetOpUplus} = \mathrm{SetOpA} \uplus \mathrm{SetOpB}
+\]
+list:
+\[
+\mathrm{SetOpDiff} = \mathrm{SetOpA} \setminus \mathrm{SetOpB}
+\]
+list:
+\[
+\mathrm{SetOpSqcap} = \mathrm{SetOpA} \sqcap \mathrm{SetOpB}
+\]
+list:
+\[
+\mathrm{SetOpSub} = ([\mathrm{SetOpC} \subset \mathrm{SetOpB}])
+\]
+list:
+\[
+\mathrm{SetOpSubEq} = ([\mathrm{SetOpC} \subseteq \mathrm{SetOpC}])
+\]
+list:
+\[
+\mathrm{SetOpSup} = ([\mathrm{SetOpB} \supset \mathrm{SetOpC}])
+\]
+list:
+\[
+\mathrm{SetOpSupEq} = ([\mathrm{SetOpC} \supseteq \mathrm{SetOpC}])
+\]
+list:
+\[
+\mathrm{SetOpSupStrict} = ([\mathrm{SetOpC} \supset \mathrm{SetOpC}])
+\]
+
+list:
+\[
+\mathbf{ElemWA} = \begin{bmatrix}{1}&{2}\\{3}&{4}\end{bmatrix}
+\]
+list:
+\[
+\mathbf{ElemWB} = \begin{bmatrix}{5}&{6}\\{7}&{8}\end{bmatrix}
+\]
+list:
+\[
+\mathbf{ElemWOut} = \bold{(}\mathbf{ElemWA} \odot \mathbf{ElemWB}\bold{)}
+\]
+
+list:
+\[
+\mathrm{NumDomList} = (-2, 0, 1.5, 3)
+\]
+list:
+\[
+\mathrm{NumDomInt} = \lbrace \mathrm{NumDomList}_{\small{idx80}} \mid \mathrm{NumDomList}_{\small{idx80}} \in \mathbb{Z} \rbrace
+\]
+list:
+\[
+\mathrm{NumDomNat} = \lbrace \mathrm{NumDomList}_{\small{idx80}} \mid \mathrm{NumDomList}_{\small{idx80}} \in \mathbb{N} \rbrace
+\]
+list:
+\[
+\mathrm{NumDomReal} = \lbrace \mathrm{NumDomList}_{\small{idx80}} \mid \mathrm{NumDomList}_{\small{idx80}} \in \mathbb{R} \rbrace
+\]
+list:
+\[
+\mathrm{NumDomRat} = \lbrace \mathrm{NumDomList}_{\small{idx80}} \mid \mathrm{NumDomList}_{\small{idx80}} \in \mathbb{Q} \rbrace
+\]
+
+list:
+\[
+\mathrm{FileIOTable} = ((1,\text{alpha},2.5),(2,\text{beta},3.5),(3,\text{gamma},4.5))
+\]
+string:
+\[
+\mathrm{FileIOText} = \text{line one line two}
+\]
+
+data:
+write.csv(\mathrm{FileIOTable} -> "iotest.csv")
+data:
+write.tsv(\mathrm{FileIOTable} -> "iotest.tsv")
+data:
+write.txt(\mathrm{FileIOText} -> "iotest.txt")
+
+data:
+read.tsv("fixture.tsv")
+list:
+\[
+\mathrm{FileIOTsvBack} = \textit{fixture.tsv}
+\]
+
+data:
+read.txt("fixture.txt")
+string:
+\[
+\mathrm{FileIOTxtBack} = \textit{fixture.txt}
+\]
+
+data:
+read.json("fixture.json")
+list:
+\[
+\mathrm{FileIOJsonBack} = \textit{fixture.json}
+\]
+
+list:
+\[
+\mathrm{BigOpList} = (2, 3, 4, 5)
+\]
+list:
+\[
+\mathrm{BigOpBools} = (1, 1, 0, 1)
+\]
+list:
+\[
+\mathrm{BigOpMatSrc} = (1, 2, 3)
+\]
+list:
+\[
+\mathbf{BigOpMats} = \bold{(}\begin{bmatrix}{\mathrm{BigOpMatSrc}_{\small{idx82}}} & {\mathrm{BigOpMatSrc}_{\small{idx82}} + 1} \\ {\mathrm{BigOpMatSrc}_{\small{idx82}}} & {\mathrm{BigOpMatSrc}_{\small{idx82}} + 2}\end{bmatrix}\bold{)}
+\]
+
+int:
+\[
+\mathrm{BigOpSum} = \sum_{\mathfrak{zq}=1}^{4} (\mathrm{BigOpList}_{\small{\mathfrak{zq}}})
+\]
+int:
+\[
+\mathrm{BigOpProd} = \prod_{\mathfrak{zq}=1}^{4} (\mathrm{BigOpList}_{\small{\mathfrak{zq}}})
+\]
+int:
+\[
+\mathrm{BigOpPartial} = \sum_{\mathfrak{zq}=2}^{3} (\mathrm{BigOpList}_{\small{\mathfrak{zq}}})
+\]
+int:
+\[
+\mathrm{BigOpNested} = \sum_{\mathfrak{zq}=1}^{4} (\sum_{\mathsf{wv7}=1}^{4} (\mathrm{BigOpList}_{\small{\mathsf{wv7}}}))
+\]
+int:
+\[
+\mathrm{BigOpFiltered} = \sum_{\mathfrak{zq}=1}^{2} (\lbrace \mathrm{BigOpList}_{\small{idx81}} \mid \mathrm{BigOpList}_{\small{idx81}} > 3 \rbrace_{\small{\mathfrak{zq}}})
+\]
+
+bool:
+\[
+\mathrm{BigOpVee} = [\bigvee_{\mathfrak{zq}=1}^{4} (\mathrm{BigOpBools}_{\small{\mathfrak{zq}}} = 1)]
+\]
+bool:
+\[
+\mathrm{BigOpWedge} = [\bigwedge_{\mathfrak{zq}=1}^{4} (\mathrm{BigOpBools}_{\small{\mathfrak{zq}}} = 1)]
+\]
+bool:
+\[
+\mathrm{BigOpOplus} = [\bigoplus_{\mathfrak{zq}=1}^{4} (\mathrm{BigOpBools}_{\small{\mathfrak{zq}}} = 1)]
+\]
+
+list:
+\[
+\mathrm{BigOpUplus} = \biguplus_{\mathfrak{zq}=1}^{\#(\mathrm{BigOpList})} (\lbrace \mathrm{BigOpList}_{\small{\mathfrak{zq}}} \rbrace)
+\]
+list:
+\[
+\mathbf{BigOpOdot} = \bigodot_{\mathsf{wv7}=1}^{\#(\mathbf{BigOpMats})} ((\mathbf{BigOpMats}_{\small{\mathsf{wv7}}})^{\mathsf{T}})
+\]
+list:
+\[
+\mathbf{BigOpOtimes} = \bigotimes_{\mathit{YOOO}=1}^{3} ((\mathbf{BigOpMats}_{\small{\mathit{YOOO}}})^{\mathsf{T}})
+\]
+list:
+\[
+\mathrm{NumDomWhole} = \lbrace \mathrm{NumDomList}_{\small{idx80}} \mid \mathrm{NumDomList}_{\small{idx80}} \in \mathbb{W} \rbrace
+\]
+
+float:
+\[
+\mathrm{AlF} = 2.5
+\]
+flt:
+\[
+\mathrm{AlG} = 0.5
+\]
+integer:
+\[
+\mathrm{AlI} = 7
+\]
+function(float, integer).flt:
+\[
+\mathrm{AlScale}(s, n) = s \cdot n
+\]
+f64:
+\[
+\mathrm{AlScaled} = \mathrm{AlScale}(1.5, 4)
+\]
+
+f64:
+\[
+\mathrm{MxPrecA} = 2 + 3 \cdot 4
+\]
+f64:
+\[
+\mathrm{MxPrecB} = (2 + 3) \cdot 4
+\]
+f64:
+\[
+\mathrm{MxPow} = 2^{10}
+\]
+f64:
+\[
+\mathrm{MxNegSq} = -2^{2}
+\]
+f64:
+\[
+\mathrm{MxFrac} = \frac{7}{2}
+\]
+f64:
+\[
+\mathrm{MxSqrt} = \sqrt{16}
+\]
+f64:
+\[
+\mathrm{MxCubeRt} = \sqrt[3]{27}
+\]
+f64:
+\[
+\mathrm{MxMod} = 7 \bmod 3
+\]
+f64:
+\[
+\mathrm{MxFact} = 5!
+\]
+f64:
+\[
+\mathrm{MxNegFact} = -3!
+\]
+f64:
+\[
+\mathrm{MxBinom} = \binom{5}{2}
+\]
+f64:
+\[
+\mathrm{MxFloor} = \lfloor 3.7 \rfloor
+\]
+int:
+\[
+\mathrm{MxFloorI} = \bold{\lfloor} 3.7 \bold{\rfloor}
+\]
+f64:
+\[
+\mathrm{MxCeil} = \lceil 3.2 \rceil
+\]
+f64:
+\[
+\mathrm{MxRoundUp} = \lfloor 2.5 \rceil
+\]
+f64:
+\[
+\mathrm{MxRoundNeg} = \lfloor -2.5 \rceil
+\]
+f64:
+\[
+\mathrm{MxAbs} = \left| -4 \right|
+\]
+f64:
+\[
+\mathrm{MxTrig} = \sin(0) + \cos(\pi)
+\]
+f64:
+\[
+\mathrm{MxLnExp} = \ln(\exp(2))
+\]
+f64:
+\[
+\mathrm{MxLog} = \log(1000)
+\]
+list:
+\[
+\mathrm{MxL} = (4, 1, 3)
+\]
+list:
+\[
+\mathrm{MxIota} = \iota{4}
+\]
+int:
+\[
+\mathrm{MxCard} = \#(\mathrm{MxL})
+\]
+f64:
+\[
+\mathrm{MxMax} = \max(\mathrm{MxL})
+\]
+f64:
+\[
+\mathrm{MxMin} = \min(\mathrm{MxL})
+\]
+list:
+\[
+\mathrm{MxArgMax} = \lbrace \iota(\#(\mathrm{MxL}))_{\small{idx}} \mid \mathrm{MxL}_{\small{idx}} = \max(\mathrm{MxL}) \rbrace
+\]
+list:
+\[
+\mathrm{MxArgMin} = \lbrace \iota(\#(\mathrm{MxL}))_{\small{idx}} \mid \mathrm{MxL}_{\small{idx}} = \min(\mathrm{MxL}) \rbrace
+\]
+f64:
+\[
+\mathrm{MxNegElem} = -\mathrm{MxL}_{\small{2}}
+\]
+list:
+\[
+\mathrm{MxAddLists} = (1, 2, 3) + (10, 20, 30)
+\]
+function(f64,f64).f64:
+\[
+\mathrm{MxHyp}(a, c) = \sqrt{a^{2} + c^{2}}
+\]
+f64:
+\[
+\mathrm{MxHypV} = \mathrm{MxHyp}(3, 4)
+\]
+function(f64).f64:
+\[
+\mathrm{MxSgn}(s) = \begin{cases} -1 & \operatorname{if} (s < 0) \\ 0 & \operatorname{if} (s = 0) \\ 1 & \operatorname{otherwise} \end{cases}
+\]
+list:
+\[
+\mathrm{MxSgnV} = (\mathrm{MxSgn}(-3), \mathrm{MxSgn}(0), \mathrm{MxSgn}(8))
+\]
+string:
+\[
+\mathrm{MxStr} = \operatorname{concat}(\text{hello}, \text{-}, \text{world})
+\]
+list:
+\[
+\mathrm{MxProjA} = \operatorname{proj}_{(1, 0, 0)}((3, 4, 5))
+\]
+list:
+\[
+\mathrm{MxProjB} = \operatorname{proj}_{(1, 1)}((2, 0))
+\]
+
+bool:
+\[
+\mathrm{LgAnd} = [(1 < 2) \land (2 < 3)]
+\]
+bool:
+\[
+\mathrm{LgOr} = [(3 < 2) \lor (5 < 1)]
+\]
+bool:
+\[
+\mathrm{LgXor} = [(1 < 2) \oplus (2 < 3)]
+\]
+bool:
+\[
+\mathrm{LgNot} = [\lnot (1 = 1)]
+\]
+bool:
+\[
+\mathrm{LgLeq} = [3 \leq 3]
+\]
+bool:
+\[
+\mathrm{LgGeq} = [4 \geq 5]
+\]
+bool:
+\[
+\mathrm{LgNeq} = [2 \neq 3]
+\]
+bool:
+\[
+\mathrm{LgChain} = [1 < 2 < 3]
+\]
+bool:
+\[
+\mathrm{LgChainF} = [3 > 2 > 2]
+\]
+bool:
+\[
+\mathrm{LgPrec} = [1 < 2]
+\]
+bool:
+\[
+\mathrm{LgSucceq} = [2 \geq 3]
+\]
+bool:
+\[
+\mathrm{LgStrEq} = [\text{ab} = \text{ab}]
+\]
+list:
+\[
+\mathrm{LgSA} = (3, 4)
+\]
+list:
+\[
+\mathrm{LgSB} = (3, 4, 5)
+\]
+list:
+\[
+\mathrm{LgSL} = (1, 2, 3)
+\]
+bool:
+\[
+\mathrm{LgIn} = [3 \in \mathrm{LgSL}]
+\]
+bool:
+\[
+\mathrm{LgNotin} = [4 \notin \mathrm{LgSL}]
+\]
+bool:
+\[
+\mathrm{LgNi} = [\mathrm{LgSL} \ni 2]
+\]
+bool:
+\[
+\mathrm{LgEven} = [4 \in 2\mathbb{N}]
+\]
+bool:
+\[
+\mathrm{LgOdd} = [3 \in 2\mathbb{N}]
+\]
+bool:
+\[
+\mathrm{LgZ} = [-3 \in \mathbb{Z}]
+\]
+bool:
+\[
+\mathrm{LgZF} = [1.5 \in \mathbb{Z}]
+\]
+bool:
+\[
+\mathrm{LgTypeF} = [1.5 \in \textsf{Float}]
+\]
+bool:
+\[
+\mathrm{LgTypeI} = [1.5 \in \textsf{Int}]
+\]
+bool:
+\[
+\mathrm{LgTypeI2} = [2 \in \textsf{Int}]
+\]
+bool:
+\[
+\mathrm{LgInText} = [1.5 \in \text{Float}]
+\]
+bool:
+\[
+\mathrm{LgSub} = [\mathrm{LgSA} \subset \mathrm{LgSB}]
+\]
+bool:
+\[
+\mathrm{LgSubSelf} = [\mathrm{LgSA} \subset \mathrm{LgSA}]
+\]
+bool:
+\[
+\mathrm{LgSubEq} = [\mathrm{LgSA} \subseteq \mathrm{LgSA}]
+\]
+bool:
+\[
+\mathrm{LgSup} = [\mathrm{LgSB} \supset \mathrm{LgSA}]
+\]
+bool:
+\[
+\mathrm{LgSupSelf} = [\mathrm{LgSA} \supset \mathrm{LgSA}]
+\]
+bool:
+\[
+\mathrm{LgSupEq} = [\mathrm{LgSB} \supseteq \mathrm{LgSA}]
+\]
+
+list:
+\[
+\mathrm{BrL} = (1, 5, 2, 7)
+\]
+list:
+\[
+\mathrm{BrM} = (10, 20, 30)
+\]
+list:
+\[
+\mathrm{BrQ} = ((1, 2), (3, 1))
+\]
+
+token:
+\[
+\mathrm{tkqa}, \mathrm{tkqb}, \mathrm{tkwn}, \mathrm{tkop}
+\]
+describe:
+\[
+\mathrm{tkqa} \in \textsf{Int}
+\]
+describe:
+\[
+\mathrm{tkqb} \in \textsf{Int}
+\]
+describe:
+\[
+\mathrm{tkwn} \in \textsf{Word}
+\]
+describe:
+\[
+\mathrm{tkwn} \notin \text{dog}
+\]
+describe:
+\[
+\mathrm{tkop} \in (\text{+} \oplus \text{-})
+\]
+template:
+\[
+\mathtt{TkPairT} = \textrm{$\mathrm{tkqa}$ $\mathrm{tkqb}$}
+\]
+template:
+\[
+\mathtt{TkNotDogT} = \textrm{$\mathrm{tkwn}$}
+\]
+template:
+\[
+\mathtt{TkOpT} = \textrm{$\mathrm{tkqa}$ $\mathrm{tkop}$ $\mathrm{tkqb}$}
+\]
+template:
+\[
+\mathtt{TkSumT} = \textrm{sum $\mathrm{tkqa}$}
+\]
+string:
+\[
+\mathrm{TkNums} = \text{1 2 3 4 5 6}
+\]
+string:
+\[
+\mathrm{TkWords} = \text{cat dog 7 bird}
+\]
+string:
+\[
+\mathrm{TkOps} = \text{3 + 4 5 - 2 6 * 1}
+\]
+string:
+\[
+\mathrm{TkSums} = \text{sum 4 total 9 sum 12}
+\]
+list:
+\[
+\mathrm{TkPairScan} = \operatorname{scan}(\mathrm{TkNums}, \mathtt{TkPairT})
+\]
+list:
+\[
+\mathrm{TkNotDogScan} = \operatorname{scan}(\mathrm{TkWords}, \mathtt{TkNotDogT})
+\]
+list:
+\[
+\mathrm{TkOpScan} = \operatorname{scan}(\mathrm{TkOps}, \mathtt{TkOpT})
+\]
+list:
+\[
+\mathrm{TkSumScan} = \operatorname{scan}(\mathrm{TkSums}, \mathtt{TkSumT})
+\]
+string:
+\[
+\mathrm{TkBack} = \operatorname{translate}(\mathrm{TkPairScan}_{\small{2}}, \mathtt{TkPairT})
+\]
+
+f64:
+\[
+\mathit{IntSingle} = \int_{0}^{2} (\mathit{xq}^{2}) \mathrm{d}\mathit{xq}
+\]
+function(f64).f64:
+\[
+\mathrm{PmSq}(s) = s^{2}
+\]
+function(f64).f64:
+\[
+\mathrm{PmCube}(s) = s^{3}
+\]
+function(f64,f64).f64:
+\[
+\mathrm{PmProd}(s, t) = s \cdot t
+\]
+function(f64,f64).f64:
+\[
+\mathrm{PmPQ}(s, t) = s^{2} \cdot t
+\]
+function(f64).list:
+\[
+\mathrm{PmVec}(s) = (s^{2}, 3 \cdot s)
+\]
+function(f64,f64).list:
+\[
+\mathrm{PmMap}(s, t) = (s \cdot t, s + t)
+\]
+function(list).f64:
+\[
+\mathrm{PmDot}(\mathbf{v}) = \mathbf{v}_{\small{1}} \cdot \mathbf{v}_{\small{2}}
+\]
+f64:
+\[
+\mathrm{PmSqD} = \mathrm{PmSq}^{\prime}(3)
+\]
+f64:
+\[
+\mathrm{PmSqDD} = \mathrm{PmSq}^{\prime\prime}(3)
+\]
+f64:
+\[
+\mathrm{PmSqTick} = \mathrm{PmSq}'(3)
+\]
+f64:
+\[
+\mathrm{PmCubeD3} = \mathrm{PmCube}^{\prime\prime\prime}(2)
+\]
+f64:
+\[
+\mathrm{PmSinD} = \sin^{\prime}(0)
+\]
+f64:
+\[
+\mathrm{PmCosDD} = \cos^{\prime\prime}(0)
+\]
+list:
+\[
+\mathrm{PmProdD} = \mathrm{PmProd}^{\prime}(2, 5)
+\]
+list:
+\[
+\mathrm{PmProdDD} = \mathrm{PmProd}^{\prime\prime}(2, 5)
+\]
+list:
+\[
+\mathrm{PmPQD} = \mathrm{PmPQ}^{\prime}(1, 2)
+\]
+list:
+\[
+\mathrm{PmPQDD} = \mathrm{PmPQ}^{\prime\prime}(1, 2)
+\]
+list:
+\[
+\mathrm{PmVecD} = \mathrm{PmVec}^{\prime}(2)
+\]
+list:
+\[
+\mathrm{PmMapD} = \mathrm{PmMap}^{\prime}(2, 5)
+\]
+list:
+\[
+\mathrm{PmDotD} = \mathrm{PmDot}^{\prime}((3, 4))
+\]
+
+description:
+\[
+\mathtt{SysU} \in \textsf{Float}
+\]
+describe:
+\[
+\mathtt{SysV} \in \textsf{Float}
+\]
+describe:
+\[
+\mathtt{SysX} \in \textsf{Float}
+\]
+describe:
+\[
+\mathtt{SysX} \in \textsf{Originator}
+\]
+describe:
+\[
+\mathtt{SysS} \in \textsf{Float}
+\]
+describe:
+\[
+\mathtt{SysG} \in \textsf{Float}
+\]
+describe:
+\[
+\mathtt{SysG} \in \textsf{Originator}
+\]
+describe:
+\[
+\mathtt{SysA} \in \textsf{Float}
+\]
+describe:
+\[
+\mathtt{SysB} \in \textsf{Float}
+\]
+describe:
+\[
+\mathtt{SysC} \in \textsf{Float}
+\]
+function(f64).f64:
+\[
+\mathrm{SysRep}(s) = \frac{4}{1 + s^{2}}
+\]
+list:
+\[
+\mathrm{SysK} = (0.5, 1, 2)
+\]
+system:
+\[
+\mathsf{SysGrow} \colonequals \begin{tabular}{|l} \mathtt{SysU} \\ \hline \mathtt{SysU}^{\prime} \leftharpoonup 1 \end{tabular}
+\]
+system:
+\[
+\mathsf{SysDecay} \colonequals \begin{tabular}{|l} \mathtt{SysU} \\ \hline \mathtt{SysU}^{\prime} \leftharpoonup -0.25 \cdot \mathtt{SysU} \\ \mathtt{SysU}^{\prime} \leftharpoonup -0.25 \cdot \mathtt{SysU} \end{tabular}
+\]
+system:
+\[
+\mathsf{SysToggle} \colonequals \begin{tabular}{|l} \mathtt{SysU}, \mathtt{SysV} \\ \hline \mathtt{SysU}^{\prime} \leftharpoonup \mathrm{SysRep}(\mathtt{SysV}) \\ \mathtt{SysU}^{\prime} \leftharpoonup -\mathtt{SysU} \\ \mathtt{SysV}^{\prime} \leftharpoonup \mathrm{SysRep}(\mathtt{SysU}) \\ \mathtt{SysV}^{\prime} \leftharpoonup -\mathtt{SysV} \end{tabular}
+\]
+# spawn1 has nothing before it, so the second row doesn't affect it
+system:
+\[
+\mathsf{SysChain} \colonequals \begin{tabular}{|l} \mathtt{SysX}_{\circ 3} \\ \hline \mathtt{SysX}_{\underbrace{spawn}}^{\prime} \leftharpoonup -\mathtt{SysX}_{\underbrace{spawn}} \\ \mathtt{SysX}_{\underbrace{spawn3}}^{\prime} \leftharpoonup \mathtt{SysX}_{(\underbrace{spawn2}=\underbrace{spawn3}-1)} \end{tabular}
+\]
+system:
+\[
+\mathsf{SysGather} \colonequals \begin{tabular}{|l} \mathtt{SysX}_{\circ 3}, \mathtt{SysS} \\ \hline \mathtt{SysX}_{\underbrace{spawn}}^{\prime} \leftharpoonup 0 \\ \mathtt{SysS}^{\prime} \leftharpoonup \begin{cases} \mathtt{SysX}_{\underbrace{spawn3}} & \operatorname{if} (\mathtt{SysX}_{\underbrace{spawn3}} > 1) \\ 0 & \operatorname{otherwise} \end{cases} \end{tabular}
+\]
+system:
+\[
+\mathsf{SysRamp} \colonequals \begin{tabular}{|l} \mathtt{SysX}_{\circ 2} \\ \hline \mathtt{SysX}_{\underbrace{1}}^{\prime} \leftharpoonup 1 \\ \mathtt{SysX}_{\underbrace{2}}^{\prime} \leftharpoonup \mathtt{SysX}_{\underbrace{1}} \end{tabular}
+\]
+system:
+\[
+\mathsf{SysRates} \colonequals \begin{tabular}{|l} \mathtt{SysX}_{\circ 3} \\ \hline \mathtt{SysX}_{\underbrace{spawn}}^{\prime} \leftharpoonup -\mathrm{SysK}_{(\small{idx}=\underbrace{spawn})} \cdot \mathtt{SysX}_{\underbrace{spawn}} \end{tabular}
+\]
+system:
+\[
+\mathsf{SysGenes} \colonequals \begin{tabular}{|l} \mathtt{SysG}_{\circ 3} \\ \hline \mathtt{SysG}_{\underbrace{1}}^{\prime} \leftharpoonup -\mathtt{SysG}_{\underbrace{1}} \\ \mathtt{SysG}_{\underbrace{2}}^{\prime} \leftharpoonup \mathtt{SysG}_{\underbrace{1}} \\ \mathtt{SysG}_{\underbrace{3}}^{\prime} \leftharpoonup 0 \end{tabular}
+\]
+system:
+\[
+\mathsf{SysRobertson} \colonequals \begin{tabular}{|l} \mathtt{SysA}, \mathtt{SysB}, \mathtt{SysC} \\ \hline \mathtt{SysA}^{\prime} \leftharpoonup -0.04 \cdot \mathtt{SysA} \\ \mathtt{SysA}^{\prime} \leftharpoonup 10^{4} \cdot \mathtt{SysB} \cdot \mathtt{SysC} \\ \mathtt{SysB}^{\prime} \leftharpoonup 0.04 \cdot \mathtt{SysA} \\ \mathtt{SysB}^{\prime} \leftharpoonup -10^{4} \cdot \mathtt{SysB} \cdot \mathtt{SysC} \\ \mathtt{SysB}^{\prime} \leftharpoonup -3 \cdot 10^{7} \cdot \mathtt{SysB}^{2} \\ \mathtt{SysC}^{\prime} \leftharpoonup 3 \cdot 10^{7} \cdot \mathtt{SysB}^{2} \end{tabular}
+\]
+list:
+\[
+\mathrm{SysGrowRun} = \mathsf{SysGrow}((\mathtt{SysU} = 0), (0, 2))
+\]
+list:
+\[
+\mathrm{SysDecayRK4} = \mathsf{SysDecay}_{\texttt{RK4}}((\mathtt{SysU} = 1), (0, 1, 2))
+\]
+list:
+\[
+\mathrm{SysDecayRadau} = \mathsf{SysDecay}((\mathtt{SysU} = 1), (0, 1, 2))
+\]
+list:
+\[
+\mathrm{SysDecayLoose} = \mathsf{SysDecay}_{\texttt{Radau}}^{(10^{-6}, 10^{-8})}((\mathtt{SysU} = 1), (0, 1, 2))
+\]
+list:
+\[
+\mathrm{SysDecayDop} = \mathsf{SysDecay}_{\texttt{DOP853}}((\mathtt{SysU} = 1), (0, 1, 2))
+\]
+list:
+\[
+\mathrm{SysSim} = \mathsf{SysToggle}_{\texttt{RK4}}((\mathtt{SysU} = 1.0, \mathtt{SysV} = 2.5), (0, 1, 3, 3.5, 3.7, 4))
+\]
+list:
+\[
+\mathrm{SysSimSwap} = \mathsf{SysToggle}_{\texttt{RK4}}((\mathtt{SysV} = 2.5, \mathtt{SysU} = 1.0), (0, 1, 3, 3.5, 3.7, 4))
+\]
+list:
+\[
+\mathrm{SysToggleDop} = \mathsf{SysToggle}_{\texttt{DOP853}}((\mathtt{SysU} = 1.0, \mathtt{SysV} = 2.5), (0, 1, 3, 3.5, 3.7, 4))
+\]
+list:
+\[
+\mathrm{SysToggleRadau} = \mathsf{SysToggle}((\mathtt{SysU} = 1.0, \mathtt{SysV} = 2.5), (0, 1, 3, 3.5, 3.7, 4))
+\]
+list:
+\[
+\mathrm{SysChainRK4} = \mathsf{SysChain}_{\texttt{RK4}}((\mathtt{SysX} = (1, 0, 0)), (0, 0.5, 1))
+\]
+list:
+\[
+\mathrm{SysChainRadau} = \mathsf{SysChain}((\mathtt{SysX} = (1, 0, 0)), (0, 0.5, 1))
+\]
+list:
+\[
+\mathrm{SysChainDop} = \mathsf{SysChain}_{\texttt{DOP853}}((\mathtt{SysX} = (1, 0, 0)), (0, 0.5, 1))
+\]
+list:
+\[
+\mathrm{SysGatherRun} = \mathsf{SysGather}_{\texttt{RK4}}((\mathtt{SysX} = (1, 2, 3), \mathtt{SysS} = 0), (0, 2))
+\]
+list:
+\[
+\mathrm{SysRampRun} = \mathsf{SysRamp}_{\texttt{RK4}}((\mathtt{SysX} = (0, 0)), (0, 1, 2))
+\]
+list:
+\[
+\mathrm{SysRatesRun} = \mathsf{SysRates}_{\texttt{RK4}}((\mathtt{SysX} = (1, 1, 1)), (0, 0.25, 0.5, 0.75, 1))
+\]
+list:
+\[
+\mathrm{SysGenesRun} = \mathsf{SysGenes}((\mathtt{SysG} = (1, 0, 5)), (0, 1))
+\]
+list:
+\[
+\mathrm{SysRobertsonRun} = \mathsf{SysRobertson}_{\texttt{Radau}}^{(10^{-8}, 10^{-12})}((\mathtt{SysA} = 1, \mathtt{SysB} = 0, \mathtt{SysC} = 0), (0, 40, 400))
+\]
+list:
+\[
+\mathrm{SysSimU} = \lbrace \mathrm{SysSim}_{\small{idx},\small{1}} \rbrace
+\]
+
+data:
+read.csv("fixturequoted.csv")
+list:
+\[
+\mathrm{CsvBack} = \textit{fixturequoted.csv}
+\]
+string:
+\[
+\mathrm{CsvComma} = \mathrm{CsvBack}_{\small{2},\small{2}}
+\]
+string:
+\[
+\mathrm{CsvQuotes} = \mathrm{CsvBack}_{\small{2},\small{3}}
+\]
+string:
+\[
+\mathrm{CsvZeros} = \mathrm{CsvBack}_{\small{1},\small{5}}
+\]
+data:
+read.vcf("fixturemeta.vcf")
+list:
+\[
+\mathrm{VcfBack} = \textit{fixturemeta.vcf}
+\]
+f64:
+\[
+\mathrm{VcfPos} = \mathrm{VcfBack}_{\small{2},\small{3}}
+\]
+list:
+\[
+\mathrm{CsvWt} = ((1, 2), (\text{a b}, \text{c}))
+\]
+data:
+write.csv(\mathrm{CsvWt} -> "iotestquoted.csv")
+
+function(f64).f64:
+\[
+\mathrm{TrFq}(s) = s^{2}
+\]
+function(f64).f64:
+\[
+\mathrm{TrGq}(s) = \mathrm{TrFq}(s + 1)
+\]
+bool:
+\[
+\mathrm{TrBefore} = [(\mathrm{TrCall} = 9) \land (\mathrm{TrFq} \triangleright 3)]
+\]
+bool:
+\[
+\mathrm{TrInner} = [(\mathrm{TrCall2} = 100) \land (\mathrm{TrFq} \triangleright 10)]
+\]
+bool:
+\[
+\mathrm{TrNever} = [\mathrm{TrFq} \triangleright 4]
+\]
+f64:
+\[
+\mathrm{TrCall} = \mathrm{TrFq}(3)
+\]
+f64:
+\[
+\mathrm{TrCall2} = \mathrm{TrGq}(9)
+\]
+
+string:
+\[
+\mathrm{TxPlain} = \text{a\]b] c$\backslash$d (f}
+\]
+string:
+\[
+\mathrm{TxPlain2} = \text{50% \lbrack \left( \to\}
+\]
+data:
+read.txt("fixturebraces.txt")
+string:
+\[
+\mathrm{TxFromFile} = \textit{fixturebraces.txt}
+\]
+token:
+\[
+\mathrm{txin}, \mathrm{txa}, \mathrm{txb}, \mathrm{txop}, \mathrm{txmul}, \mathrm{txadd}, \mathrm{txpar}, \mathrm{txea}, \mathrm{txeb}, \mathrm{txeop}, \mathrm{txaddone}
+\]
+describe:
+\[
+\mathrm{txb} \in \bullet
+\]
+describe:
+\[
+\mathrm{txa} \in \bullet
+\]
+describe:
+\[
+\mathrm{txin} \in \bullet
+\]
+template:
+\[
+\mathtt{TxLitT} = \textrm{x$\mathnormal{\backslash}$]y$\mathnormal{\lbrace}$z}
+\]
+template:
+\[
+\mathtt{TxBracketT} = \textrm{$\mathnormal{\backslash}$[ $\mathrm{txin}$ $\mathnormal{\backslash}$]}
+\]
+string:
+\[
+\mathrm{TxSrc} = \text{x \[ y \] z}
+\]
+string:
+\[
+\mathrm{TxMade} = \operatorname{translate}(\emptyset, \mathtt{TxLitT})
+\]
+template:
+\[
+\mathtt{TxPlainT} = \textrm{p\q [ \to % $\mathrm{txin}$ $\mathnormal{\rbrace}$ $\mathnormal{\$}$}
+\]
+string:
+\[
+\mathrm{TxPlainMade} = \operatorname{translate}(\text{50}, \mathtt{TxPlainT})
+\]
+list:
+\[
+\mathrm{TxBrackets} = \operatorname{scan}(\mathrm{TxSrc}, \mathtt{TxBracketT})
+\]
+list:
+\[
+\mathrm{TxEmpty} = \emptyset
+\]
+# evalrec's record of captures is shown alongside the order of actions it carried out (similar to a parsing sequence)
+describe:
+\[
+\mathrm{txa} \notin \text{ }
+\]
+describe:
+\[
+\mathrm{txa} \notin \text{(}
+\]
+describe:
+\[
+\mathrm{txa} \notin \text{)}
+\]
+describe:
+\[
+\mathrm{txb} \notin \text{ }
+\]
+describe:
+\[
+\mathrm{txb} \notin \text{(}
+\]
+describe:
+\[
+\mathrm{txb} \notin \text{)}
+\]
+template:
+\[
+\mathtt{TxMulT} = \textrm{$\mathrm{txa}$ $\mathnormal{\backslash}$cdot $\mathrm{txb}$}
+\]
+template:
+\[
+\mathtt{TxAddT} = \textrm{$\mathrm{txa}$ $\mathrm{txop}$ $\mathrm{txb}$}
+\]
+template:
+\[
+\mathtt{TxParT} = \textrm{( $\mathrm{txa}$ )}
+\]
+evaluator:
+\[
+\mathsf{TxArith} \colonequals \begin{tabular}{|l} \mathrm{txpar} \prec \mathrm{txmul} \prec \mathrm{txadd} \\ \hline \mathrm{txop} \in (\text{+} \oplus \text{-}) \\ \mathrm{txmul} \Rsh \operatorname{concat}(\text{[}, \mathrm{txa}, \text{*}, \mathrm{txb}, \text{]}) \\ \mathrm{txadd} \Rsh \operatorname{concat}(\text{[}, \mathrm{txa}, \mathrm{txop}, \mathrm{txb}, \text{]}) \\ \mathrm{txpar} \Rsh \mathrm{txa} \\ \mathrm{txmul} \Mapsto \mathtt{TxMulT} \\ \mathrm{txadd} \Mapsto \mathtt{TxAddT} \\ \mathrm{txpar} \Mapsto \mathtt{TxParT} \end{tabular}
+\]
+string:
+\[
+\mathrm{TxArithEval} = \operatorname{eval}(\mathsf{TxArith}, \text{2 + 3 \cdot 4 - 5})
+\]
+list:
+\[
+\mathrm{TxArithRec} = \operatorname{evalrec}(\mathsf{TxArith}, \text{( 2 + 3 ) \cdot 4})
+\]
+# TxAddRows picks txadd's rewrites with \ni, not =: \ni compares tokens.
+list:
+\[
+\mathrm{TxAddRows} = \lbrace \mathrm{TxArithRec}_{\small{3},\small{idx}} \mid \mathrm{TxArithRec}_{\small{4},\small{idx}} \ni \mathrm{txadd} \rbrace
+\]
+describe:
+\[
+\mathrm{txea} \in \textsf{Int}
+\]
+describe:
+\[
+\mathrm{txeb} \in \textsf{Int}
+\]
+template:
+\[
+\mathtt{TxSumT} = \textrm{$\mathrm{txea}$ $\mathrm{txeop}$ $\mathrm{txeb}$}
+\]
+template:
+\[
+\mathtt{TxDiffT} = \textrm{$\mathrm{txea}$ - $\mathrm{txeb}$}
+\]
+evaluator:
+\[
+\mathsf{TxAdder} \colonequals \begin{tabular}{|l} \mathrm{txsubone} \prec \mathrm{txaddone} \\ \hline \mathrm{txeop} \in \text{+} \\ \mathrm{txsubone} \Rsh \bold{\lfloor} (\mathrm{txea} - \mathrm{txeb}) \bold{\rceil} \\ \mathrm{txaddone} \Rsh \bold{\lfloor} (\mathrm{txea} + \mathrm{txeb}) \bold{\rceil} \\ \mathrm{txsubone} \Mapsto \mathtt{TxDiffT} \\ \mathrm{txaddone} \Mapsto \mathtt{TxSumT} \end{tabular}
+\]
+int:
+\[
+\mathrm{TxAdderEval} = \operatorname{eval}(\mathsf{TxAdder}, \text{1 + 2 + 3})
+\]
+list:
+\[
+\mathrm{TxAdderRec} = \operatorname{evalrec}(\mathsf{TxAdder}, \text{1 + 2 + 3})
+\]
+
+function(int, int).int:
+\[
+\mathrm{AdHdAdd}(a, c) = a + c
+\]
+function(f64):
+\[
+\mathrm{AdHdHalf}(t) = \frac{t}{2}
+\]
+\[
+\mathrm{AdHdBare} = 7
+\]
+list:
+\[
+\mathrm{AdHdShown} = (\mathrm{AdHdAdd}(2, 3),
+\mathrm{AdHdHalf}(5),
+\mathrm{AdHdBare})
+\]
+
+\[
+\mathrm{\hat{AdNmP}} = 1
+\]
+\[
+\mathrm{\bar{AdNmP}} = 2
+\]
+\[
+\mathrm{\tilde{AdNmP}} = 3
+\]
+list:
+\[
+\mathrm{\vec{AdNmP}} = (1, 2)
+\]
+\[
+\mathit{AdNmQ} = 4
+\]
+list:
+\[
+\mathrm{AdNmShown} = (\mathrm{\hat{AdNmP}},
+\mathrm{\bar{AdNmP}},
+\mathrm{\tilde{AdNmP}},
+\mathrm{\vec{AdNmP}},
+\mathit{AdNmQ})
+\]
+
+int:
+\[
+\mathrm{AdArBig} = 2^{100}
+\]
+\[
+\mathrm{AdArX} = 2
+\]
+# 2^{100} is exact. no size limit on integers
+list:
+\[
+\mathrm{AdArNums} = (\mathrm{AdArBig},
+2 \times 3,
+7 \div 2,
+3 \mathrm{AdArX},
+\operatorname{mod}(7, 3),
+\bold{\lceil} 2.1 \bold{\rceil},
+\mathrm{e},
+\infty,
+1 \quad + \qquad 2)
+\]
+list:
+\[
+\mathrm{AdArTrig} = (\tan(0),
+\cot(\frac{\pi}{4}),
+\sec(0),
+\csc(\frac{\pi}{2}),
+\arcsin(1),
+\arccos(1),
+\arctan(1),
+\sinh(0),
+\cosh(0),
+\tanh(0))
+\]
+list:
+\[
+\mathrm{AdArLogs} = (\log_{2}(8),
+\lg(8),
+\Gamma(5),
+\operatorname{erf}(0),
+\mathds{I}(2 > 1),
+\mathds{I}(2 < 1))
+\]
+list:
+\[
+\mathrm{AdArCalls} = (\sin^{2}(1) + \cos^{2}(1),
+\mathrm{AdArX}(3),
+\pi(2),
+5 (10)_{\small{1}})
+\]
+
+list:
+\[
+\mathrm{AdLgRel} = ([\neg (1 = 2)],
+[1 \ne 2],
+[2 \le 2],
+[3 \ge 2],
+\top,
+[3 > 4],
+[2 \leq 2])
+\]
+list:
+\[
+\mathrm{AdLgTypes} = ([\top \in \textsf{Bool}],
+[\text{a} \in \textsf{String}],
+[\mathsf{AdGrBare} \in \textsf{Graph}],
+[2 \in \textsf{String}])
+\]
+list:
+\[
+\mathrm{AdLgStatements} = ([1 = 2], [1 > 2], [1 < 2])
+\]
+list:
+\[
+\mathrm{AdCdL} = (4, 2, 8, 15, 20, 50)
+\]
+function(f64).f64:
+\[
+\mathrm{AdCdPos}(s) = ([s > 0] \mapsto (s)) \rightarrowtriangle 0
+\]
+list:
+\[
+\mathrm{AdCdShown} = ((1, [\mathrm{AdArX} > 3] \mapsto (2), 3),
+(1, [\mathrm{AdArX} > 1] \mapsto (2), 3),
+(([\mathrm{AdArX} > 3] \mapsto (2)) \rightarrowtriangle 5),
+\lbrace [\mathrm{AdCdL}_{\small{idx}} > 6] \mapsto (\mathrm{AdCdL}_{\small{idx}}) \rbrace,
+\lbrace ([\small{idx} = 2] \mapsto (0)) \rightarrowtriangle \mathrm{AdCdL}_{\small{idx}} \rbrace,
+\mathrm{AdCdPos}(-3),
+\mathrm{AdCdPos}(3),
+\sum_{i=1}^{5} ([i > 2] \mapsto (i)))
+\]
+
+list:
+\[
+\mathrm{AdSoL} = ((1, 2), (2, 3), (3, 2, 4))
+\]
+list:
+\[
+\mathrm{AdSoBig} = (\bigcup_{i=1}^{3} (i, i + 1),
+\bigcap_{i=1}^{3} (\mathrm{AdSoL}_{\small{i}}),
+\bigsqcap_{i=1}^{3} (\mathrm{AdSoL}_{\small{i}}),
+3 \sqcap 2.5,
+2 \sum_{i=1}^{3} (i))
+\]
+function(f64).f64:
+\[
+\mathrm{AdSoSq}(t) = t^{2}
+\]
+function(int, int).int:
+\[
+\mathrm{AdSoAdd}(q, \mathit{adr}) = q + \mathit{adr}
+\]
+list:
+\[
+\mathrm{AdSoCalls} = (\mathrm{AdSoSq}\llparenthesis (1, 2, 3) \rrparenthesis,
+\mathrm{AdSoAdd}\llparenthesis (1, 2, 3), (10, 20, 30) \rrparenthesis)
+\]
+list:
+\[
+\mathrm{AdSoMixed} = (1, 2, \text{zzz})
+\]
+list:
+\[
+\mathrm{AdSoValid} = \bold{(} \mathrm{AdSoMixed}_{\small{idx}} + 2 \bold{)}
+\]
+
+list:
+\[
+\mathrm{AdLmShown} = (\lim_{\mathit{lv} \to 0} (\frac{\sin(\mathit{lv})}{\mathit{lv}}),
+\lim_{\mathit{lv} \to 2} (\frac{\mathit{lv}^{2} - 4}{\mathit{lv} - 2}),
+\lim_{\mathit{lv} \to 0^{+}} (\frac{1}{\mathit{lv}}),
+\lim_{\mathit{lv} \to 0^{-}} (\frac{1}{\mathit{lv}}),
+\lim_{\mathit{lv} \to \infty} ((1 + \frac{1}{\mathit{lv}})^{\mathit{lv}}),
+\lim_{\mathit{lv} \to \infty} (\frac{\ln(\mathit{lv})}{\mathit{lv}}))
+\]
+
+list:
+\[
+\mathrm{AdLmWhole} = (\lim_{\mathit{lw} \to \infty, \mathit{lw} \in \mathbb{W}} (\sin(\pi \mathit{lw})),
+\lim_{\mathit{lw} \to \infty, \mathit{lw} \in \mathbb{N}} (\frac{(-1)^{\mathit{lw}}}{\mathit{lw}}),
+\lim_{\mathit{lw} \to -\infty, \mathit{lw} \in \mathbb{Z}} (\frac{(-1)^{\mathit{lw}}}{\mathit{lw}} + 2),
+\lim_{\mathit{lw} \to \infty, \mathit{lw} \in \mathbb{W}} (\frac{\mathit{lw} \bmod 3}{\mathit{lw}} + 5),
+\lim_{\mathit{lw} \to \infty, \mathit{lw} \in \mathbb{W}} (\sin(\pi \sqrt{\mathit{lw}^{2} + 1})),
+\lim_{\mathit{lw} \to \infty, \mathit{lw} \in \mathbb{W}} (\frac{\lfloor \frac{\mathit{lw}}{2} \rfloor}{\mathit{lw}}),
+\lim_{\mathit{lw} \to \infty, \mathit{lw} \in \mathbb{W}} (\frac{\mathit{lw}!}{\mathit{lw}^{\mathit{lw}}}),
+\lim_{\mathit{lw} \to \infty, \mathit{lw} \in \mathbb{W}} (\frac{(\mathit{lw}!)^{\frac{1}{\mathit{lw}}}}{\mathit{lw}}),
+\lim_{\mathit{lw} \to \infty, \mathit{lw} \in \mathbb{W}} (\binom{2\mathit{lw}}{\mathit{lw}} \frac{\sqrt{\pi \mathit{lw}}}{4^{\mathit{lw}}}),
+\lim_{\mathit{lw} \to \infty, \mathit{lw} \in \mathbb{W}} (0^{\mathit{lw}}),
+\lim_{\mathit{lw} \to \infty, \mathit{lw} \in \mathbb{W}} ((1 - \mathit{lw})^{-\mathit{lw}}))
+\]
+
+function(f64).f64:
+\[
+\mathrm{AdDvCube}(s) = s^{3}
+\]
+function(f64).f64:
+\[
+\mathrm{AdDvSq}(s) = \mathrm{AdDvCube}^{\prime}(s)
+\]
+function(f64, f64).f64:
+\[
+\mathrm{AdDvF}(s, t) = s^{2} t + \sin(t)
+\]
+function(f64, f64, f64).list:
+\[
+\mathrm{AdDvV}(s, t, z) = (s t, t z^{2}, s + z)
+\]
+list:
+\[
+\mathrm{AdDvShown} = (\mathrm{AdDvSq}(2),
+\nabla \mathrm{AdDvF}(1, 2),
+\nabla \cdot \mathrm{AdDvV}(1, 2, 3),
+\nabla \times \mathrm{AdDvV}(1, 2, 3),
+\nabla^{2} \mathrm{AdDvF}(1, 2),
+\nabla_{s} \mathrm{AdDvF}(1, 2))
+\]
+# Region tables must be used for integrals rather than regular description tables
+describe.region:
+\[
+\mathrm{AdInK} \colonequals \begin{tabular}{|l} \mathrm{a}, \mathrm{b}, \mathrm{c} \\ \hline 0 < \mathrm{a} < 1 \\ 0 < \mathrm{b} < 1 - \mathrm{a} \\ 0 < \mathrm{c} < 1 - \mathrm{a} - \mathrm{b} \end{tabular}
+\]
+list:
+\[
+\mathrm{AdInShown} = (\int_{0}^{1} \frac{1}{\sqrt{t}} \mathrm{d}t,
+\int_{0}^{\infty} \exp(-t) \mathrm{d}t,
+\int_{0}^{\infty} \frac{\sin(t)}{t} \mathrm{d}t,
+\int_{0}^{1} \int_{0}^{\mathit{iu}} \mathit{iu} \mathit{iv} \mathrm{d}\mathit{iv} \mathrm{d}\mathit{iu},
+\iiint_{(\mathrm{a}, \mathrm{b}, \mathrm{c}) \in \mathrm{AdInK}} 1 \mathrm{d}\mathrm{a} \mathrm{d}\mathrm{b} \mathrm{d}\mathrm{c})
+\]
+
+# An integral by a named method represents its value rather than its "exact" value
+list:
+\[
+\mathrm{AdInMethods} = (\int_{0}^{1} (\mathds{I}(t < 0.5) t) \mathrm{d}t,
+\overset{\texttt{GaussKronrod}}{\int_{0}^{1}} t^{2} \mathrm{d}t,
+\overset{\texttt{Exact}}{\int_{0}^{1}} t^{2} \mathrm{d}t,
+\overset{\texttt{GaussKronrod}}{\int_{0}^{\infty}} \exp(-t) \mathrm{d}t,
+\overset{\texttt{GaussKronrod}^{(10^{-6}, 10^{-8})}}{\int_{0}^{\pi}} \sin(t) \mathrm{d}t,
+\overset{\texttt{GaussKronrod}}{\int_{0}^{1}} \overset{\texttt{GaussKronrod}}{\int_{0}^{\mathit{iu}}} \mathit{iu} \mathit{iv} \mathrm{d}\mathit{iv} \mathrm{d}\mathit{iu},
+\overset{\texttt{TanhSinh}}{\int_{0}^{1}} \frac{1}{\sqrt{t}} \mathrm{d}t,
+\overset{\texttt{TanhSinh}}{\int_{-\infty}^{\infty}} \frac{1}{1 + t^{2}} \mathrm{d}t,
+\overset{\texttt{TanhSinh}^{(10^{-12}, 0)}}{\int_{-1}^{1}} \sqrt{1 - t^{2}} \mathrm{d}t,
+\overset{\texttt{Exact}}{\lim_{\mathit{lv} \to 0}} (\frac{\sin(\mathit{lv})}{\mathit{lv}}))
+\]
+
+list:
+\[
+\mathbf{AdMtA} = \begin{pmatrix} 2 & 1 \\ 1 & 3 \end{pmatrix}
+\]
+list:
+\[
+\mathbf{AdMtB} = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}
+\]
+list:
+\[
+\mathbf{AdMtR} = \begin{pmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \end{pmatrix}
+\]
+list:
+\[
+\mathbf{AdMtV} = (1, 10, 100)
+\]
+list:
+\[
+\mathrm{AdMtProducts} = (\mathbf{AdMtR} \cdot \mathbf{AdMtV},
+(1, 10) \cdot \mathbf{AdMtR},
+\mathbf{AdMtA}^{2},
+\mathbf{AdMtA}^{-2},
+\mathbf{AdMtA} \cdot \mathbb{I},
+2 \cdot \mathbf{AdMtA})
+\]
+list:
+\[
+\mathrm{AdMtOther} = (\mathbf{AdMtA} \otimes \mathbf{AdMtB},
+(1, 2, 3) \boxdot (4, 5, 6),
+\mathbf{AdMtA} \boxdot \mathbf{AdMtB},
+\langle (1, 2, 3), (4, 5, 6) \rangle)
+\]
+list:
+\[
+\mathrm{AdMtNorms} = (\lVert (3, 4) \rVert,
+\lVert (3, -4) \rVert_{1},
+\lVert (3, -4) \rVert_{\infty},
+\lVert (3, 4) \rVert_{3},
+\lVert \mathbf{AdMtR} \rVert_{\mathrm{F}})
+\]
+list:
+\[
+\mathrm{AdMtFuncs} = (\det(\mathbf{AdMtA}),
+\operatorname{inv}(\mathbf{AdMtA}),
+\operatorname{im}(\mathbf{AdMtB}),
+\operatorname{diag}((1, 2)),
+\operatorname{trace}(\mathbf{AdMtA}),
+\operatorname{transpose}(\mathbf{AdMtR}),
+\dim(\mathbf{AdMtR}),
+\operatorname{cross}((1, 0, 0), (0, 1, 0)),
+\operatorname{line}((1, 0), (1, 1)))
+\]
+list:
+\[
+\mathrm{AdMtIn} = ([1 \in \mathbf{AdMtR}],
+[(1, 2, 3) \in \mathbf{AdMtR}],
+1 \in \mathbf{AdMtR}_{\small{idx},\small{idx2}})
+\]
+
+graph:
+\[
+\mathsf{AdGrG} = \bold{\lbrace} \overparen{1 \colon \text{a}} \xrightarrow{2} \overparen{2 \colon \text{b}}, \overparen{2 \colon \text{b}} \leftrightarrow \overparen{3 \colon \text{c}}, \overparen{3 \colon \text{c}} \xrightarrow{0.5} \overparen{1 \colon \text{a}}, \overparen{1 \colon \text{a}} \nrightarrow \overparen{4 \colon \text{d}} \bold{\rbrace}
+\]
+graph:
+\[
+\mathsf{AdGrH} = \bold{\lbrace} \overparen{2 \colon \text{b}} \leftrightarrow \overparen{3 \colon \text{c}}, \overparen{3 \colon \text{c}} \rightarrow \overparen{5 \colon \text{e}} \bold{\rbrace}
+\]
+graph:
+\[
+\mathsf{AdGrBare} = \bold{\lbrace} 3 \to 2, 2 \to 5 \bold{\rbrace}
+\]
+list:
+\[
+\mathrm{AdGrL} = (3, 6, 2)
+\]
+list:
+\[
+\mathrm{AdGrRows} = \lbrace \bold{\lbrace} \overparen{\mathrm{AdGrL}_{\small{idx}} \colon 1} \to \overparen{\text{hub} \colon 1} \bold{\rbrace} \mid \mathrm{AdGrL}_{\small{idx}} > 2 \rbrace
+\]
+list:
+\[
+\mathsf{AdGrUp} = \bold{(} \bold{\lbrace} [\mathrm{AdGrL}_{\small{idx}} < \mathrm{AdGrL}_{\small{idx2}}] \mapsto (\overparen{\mathrm{AdGrL}_{\small{idx}} \colon 1} \to \overparen{\mathrm{AdGrL}_{\small{idx2}} \colon 1}) \bold{\rbrace} \bold{)}
+\]
+graph:
+\[
+\mathsf{AdGrUpAll} = \bigcup_{i=1}^{\#(\mathsf{AdGrUp})} (\mathsf{AdGrUp}_{\small{i}})
+\]
+# Graphs in outputs: -> is one way, <-> is both ways, -/-> is not that way.
+# Weights other than the default of 1 are shown between the dashes
+list:
+\[
+\mathrm{AdGrPaths} = ((1 \leadsto 3) \in \mathsf{AdGrG},
+\nabla^{2} \mathsf{AdGrG},
+\operatorname{neighbors}(\mathsf{AdGrG}, 3))
+\]
+list:
+\[
+\mathrm{AdGrSets} = (\mathsf{AdGrG} \cup \mathsf{AdGrH},
+\mathsf{AdGrG} \cap \mathsf{AdGrH},
+\mathsf{AdGrG} \setminus \mathsf{AdGrH},
+\mathsf{AdGrBare})
+\]
+list:
+\[
+\mathrm{AdGrPositions} = (\mathsf{AdGrG}_{\underparen{2}},
+\lbrace \mathsf{AdGrG}_{\underparen{node}} \rbrace,
+\lbrace \mathsf{AdGrG}_{\underbrack{edge}} \rbrace,
+\lbrace \mathsf{AdGrG}_{\overbrack{weight}} \rbrace,
+\boxed{\leftrightarrow},
+\lbrace [\mathsf{AdGrG}_{\underbrack{edge}} = \boxed{\leftrightarrow}] \rbrace)
+\]
+list:
+\[
+\mathrm{AdGrLists} = (\mathrm{AdGrRows},
+\biguplus_{i=1}^{\#(\mathrm{AdGrRows})} (\mathrm{AdGrRows}_{\small{i}}),
+\mathsf{AdGrUp},
+\mathsf{AdGrUpAll})
+\]
+
+describe:
+\[
+\mathtt{AdSyU} \in \textsf{Float}
+\]
+describe:
+\[
+\mathtt{AdSyU} > 0
+\]
+system:
+\[
+\mathsf{AdSyDecay} \colonequals \begin{tabular}{|l} \mathtt{AdSyU} \\ \hline \mathtt{AdSyU}^{\prime} \leftharpoonup -\mathtt{AdSyU} \end{tabular}
+\]
+describe:
+\[
+\mathtt{AdSyC} \in \textsf{Float}
+\]
+system:
+\[
+\mathsf{AdSyClip} \colonequals \begin{tabular}{|l} \mathtt{AdSyC} \\ \hline \mathtt{AdSyC}^{\prime} \leftharpoonup [\mathtt{AdSyC} > 5] \mapsto (-\mathtt{AdSyC}) \end{tabular}
+\]
+list:
+\[
+\mathrm{AdSyRuns} = (\mathsf{AdSyDecay}_{\texttt{RK4}}((\mathtt{AdSyU} = 10), (0, 0.5, 1)),
+\mathsf{AdSyClip}_{\texttt{RK4}}((\mathtt{AdSyC} = 10), (0, 0.5, 1, 2)),
+[\mathsf{AdSyDecay} \in \textsf{System}],
+[\mathrm{AdArX} \in \textsf{System}])
+\]
+
+list:
+\[
+\mathrm{AdStL} = (1, 2, 3, 4)
+\]
+describe:
+\[
+\mathrm{AdStWait} \sim \mathcal{G}_{\texttt{rate}}(2, 4)
+\]
+list:
+\[
+\mathrm{AdStMeans} = (\mathds{E}(\mathrm{AdStL}),
+\mathds{E}(\mathcal{N}(3, 4)),
+\operatorname{Var}(\mathcal{N}(0, 4)),
+\mathds{E}(\mathcal{G}_{\texttt{scale}}(2, 3)),
+\operatorname{Var}(\mathcal{G}_{\texttt{scale}}(2, 3)),
+\mathds{E}(\mathrm{AdStWait}),
+\mathds{E}(\mathcal{B}(0.5)),
+\operatorname{cdf}(3, \mathcal{P}(2)))
+\]
+
+token:
+\[
+\mathrm{adlo}, \mathrm{adup}, \mathrm{adpu}, \mathrm{adhx}, \mathrm{adtb}, \mathrm{adws}, \mathrm{adsl}, \mathrm{adel}, \mathrm{adwl}, \mathrm{adib}, \mathrm{adia}, \mathrm{adcc}
+\]
+describe:
+\[
+\mathrm{adcc} \in \bullet
+\]
+describe:
+\[
+\mathrm{adlo} \in \textsf{Lower}
+\]
+describe:
+\[
+\mathrm{adup} \in \textsf{Upper}
+\]
+describe:
+\[
+\mathrm{adpu} \in \textsf{Punct}
+\]
+describe:
+\[
+\mathrm{adhx} \in \textsf{Hex}
+\]
+describe:
+\[
+\mathrm{adtb} \in \textsf{Tab}
+\]
+describe:
+\[
+\mathrm{adws} \in \textsf{Whitespace}
+\]
+describe:
+\[
+\mathrm{adwl} \in \textsf{Alpha}
+\]
+describe:
+\[
+\mathrm{adsl} \in \textsf{StartOfLine}
+\]
+describe:
+\[
+\mathrm{adel} \in \textsf{EndOfLine}
+\]
+describe:
+\[
+\mathrm{adia} \in \textsf{Lower}
+\]
+describe:
+\[
+\mathrm{adib} \in \textsf{IdentBoundary}
+\]
+describe:
+\[
+\mathrm{adcc} \in (1 < \textsf{CharCount} \leq 3)
+\]
+template:
+\[
+\mathtt{AdTpLo} = \textrm{[$\mathrm{adlo}$]}
+\]
+template:
+\[
+\mathtt{AdTpUp} = \textrm{[$\mathrm{adup}$]}
+\]
+template:
+\[
+\mathtt{AdTpPu} = \textrm{$\mathrm{adpu}$}
+\]
+template:
+\[
+\mathtt{AdTpHx} = \textrm{#$\mathrm{adhx}$}
+\]
+template:
+\[
+\mathtt{AdTpWs} = \textrm{a$\mathrm{adws}$b}
+\]
+template:
+\[
+\mathtt{AdTpSol} = \textrm{$\mathrm{adsl}$$\mathrm{adwl}$}
+\]
+template:
+\[
+\mathtt{AdTpEol} = \textrm{$\mathrm{adwl}$$\mathrm{adel}$}
+\]
+template:
+\[
+\mathtt{AdTpIb} = \textrm{$\mathrm{adia}$$\mathrm{adib}$}
+\]
+template:
+\[
+\mathtt{AdTpCc} = \textrm{$\mathrm{adcc}$!}
+\]
+data:
+read.txt("fixturelines.txt")
+string:
+\[
+\mathrm{AdTpLines} = \textit{fixturelines.txt}
+\]
+list:
+\[
+\mathrm{AdTpTypes} = (\operatorname{scan}(\text{[abc] [aBc] [ABC]}, \mathtt{AdTpLo}),
+\operatorname{scan}(\text{[abc] [aBc] [ABC]}, \mathtt{AdTpUp}),
+\operatorname{scan}(\text{a_b!? ...}, \mathtt{AdTpPu}),
+\operatorname{scan}(\text{#ff #zz #a0}, \mathtt{AdTpHx}),
+\operatorname{scan}(\text{a b a	b ab}, \mathtt{AdTpWs}),
+\operatorname{scan}(\mathrm{AdTpLines}, \mathtt{AdTpSol}),
+\operatorname{scan}(\mathrm{AdTpLines}, \mathtt{AdTpEol}),
+\operatorname{scan}(\text{ab abc_d ab9 x-y}, \mathtt{AdTpIb}),
+\operatorname{scan}(\text{a! ab! abc! abcd!}, \mathtt{AdTpCc}))
+\]
+# _{\texttt{Consumes}} means each element is used once (the 7s here)
+list:
+\[
+\mathbf{AdTpXi} = (7, 9, 7)
+\]
+token:
+\[
+\mathtt{adua}, \mathtt{adub}, \mathtt{aduc}, \mathtt{adud}
+\]
+describe:
+\[
+\mathtt{adua} \in \mathbf{AdTpXi}_{\small{\bullet}}
+\]
+describe:
+\[
+\mathtt{adua} \in \textsf{Unshared}
+\]
+describe:
+\[
+\mathtt{adub} \in \mathbf{AdTpXi}_{\small{\bullet}}
+\]
+describe:
+\[
+\mathtt{adub} \in \textsf{Unshared}^{\texttt{Distinct}}
+\]
+describe:
+\[
+\mathtt{aduc} \in \mathbf{AdTpXi}_{\small{\bullet}}
+\]
+describe:
+\[
+\mathtt{aduc} \in \textsf{Unshared}_{\texttt{Consumes}}
+\]
+describe:
+\[
+\mathsf{AdTpK} \colonequals \begin{tabular}{|l} \mathtt{adud} \in \mathbf{AdTpXi}_{\small{\bullet}} \\ \mathtt{adud} \in \textsf{Unshared}_{\texttt{Consumes}}^{\texttt{Distinct}} \end{tabular}
+\]
+template:
+\[
+\mathtt{AdTpUa} = \textrm{$\mathtt{adua}$-$\mathtt{adua}$}
+\]
+template:
+\[
+\mathtt{AdTpUb} = \textrm{$\mathtt{adub}$-$\mathtt{adub}$}
+\]
+template:
+\[
+\mathtt{AdTpUc} = \textrm{$\mathtt{aduc}$-$\mathtt{aduc}$}
+\]
+template:
+\[
+\mathtt{AdTpUd} = \textrm{$\mathtt{adud}$-$\mathtt{adud}$}
+\]
+list:
+\[
+\mathrm{AdTpUnshared} = (\operatorname{scan}(\text{7-7 7-9 9-9}, \mathtt{AdTpUa}),
+\operatorname{scan}(\text{7-7 7-9 9-9}, \mathtt{AdTpUb}),
+\operatorname{scan}(\text{7-7 7-9 9-9}, \mathtt{AdTpUc}),
+\operatorname{scan}(\text{7-7 7-9 9-9}, \mathtt{AdTpUd}))
+\]
+list:
+\[
+\mathrm{AdTpPairs} = ((\text{x}, \text{y}), (\text{z}, \text{w}))
+\]
+list:
+\[
+\mathrm{AdTpKinds} = (\textsf{Hex}, \textsf{Alpha})
+\]
+list:
+\[
+\mathbf{AdTpA} = (1, 2)
+\]
+list:
+\[
+\mathbf{AdTpB} = (1, 2, 3)
+\]
+token:
+\[
+\mathrm{adem}, \mathrm{adzz}, \mathrm{advl}, \mathrm{adna}, \mathrm{adnb}, \mathrm{adwd}, \mathrm{adct}, \mathrm{adin}, \mathrm{adp}, \mathrm{adq}, \mathrm{adbo}, \mathrm{adlg}, \mathrm{adsb}
+\]
+describe:
+\[
+\mathrm{adct} \in \bullet
+\]
+describe:
+\[
+\mathrm{adnb} \in \bullet
+\]
+describe:
+\[
+\mathrm{adna} \in \bullet
+\]
+describe:
+\[
+\mathrm{adna} \notin \text{!}
+\]
+describe:
+\[
+\mathrm{adnb} \notin \text{!}
+\]
+describe:
+\[
+\mathrm{adem} \in \varnothing
+\]
+describe:
+\[
+\mathrm{adzz} \in \mathbb{Z}
+\]
+describe:
+\[
+\mathrm{advl} \in 12
+\]
+describe:
+\[
+\mathrm{adna} \notin (\text{x} \lor \text{y})
+\]
+describe:
+\[
+\mathrm{adnb} \notin \mathrm{AdTpPairs}_{\small{\bullet}, \small{1}}
+\]
+describe:
+\[
+\mathrm{adwd} \in \textsf{Word}
+\]
+describe:
+\[
+\mathrm{adct} \in (\#(\mathrm{adwd}) = 3)
+\]
+describe:
+\[
+\mathrm{adp} \in \textsf{Int}
+\]
+describe:
+\[
+\mathrm{adq} \in \textsf{Int}
+\]
+describe:
+\[
+\mathrm{adin} \in \mathtt{AdTpComma}
+\]
+# It is only possible to use atypical placeholder names with big operators and they can only link within their own private scope
+describe:
+\[
+\mathrm{adbo} \in \bigvee_{i=1}^{2} (\mathrm{AdTpKinds}_{\small{i}})
+\]
+describe:
+\[
+\mathrm{adlg} \in (\textsf{Hex} \land \textsf{Alpha})
+\]
+describe:
+\[
+\mathrm{adsb} \in \begin{cases} \text{in} & \operatorname{if} (\mathbf{AdTpA} \subset \mathbf{AdTpB}) \\ \text{out} & \operatorname{otherwise} \end{cases}
+\]
+template:
+\[
+\mathtt{AdTpEm} = \textrm{[$\mathrm{adem}$]}
+\]
+template:
+\[
+\mathtt{AdTpZz} = \textrm{$\mathrm{adzz}$ !}
+\]
+template:
+\[
+\mathtt{AdTpVl} = \textrm{x $\mathrm{advl}$!}
+\]
+template:
+\[
+\mathtt{AdTpNa} = \textrm{$\mathrm{adna}$!}
+\]
+template:
+\[
+\mathtt{AdTpNb} = \textrm{$\mathrm{adnb}$!}
+\]
+template:
+\[
+\mathtt{AdTpCt} = \textrm{$\mathrm{adct}$ !}
+\]
+template:
+\[
+\mathtt{AdTpComma} = \textrm{$\mathrm{adp}$,$\mathrm{adq}$}
+\]
+template:
+\[
+\mathtt{AdTpIn} = \textrm{$\mathrm{adin}$ !}
+\]
+template:
+\[
+\mathtt{AdTpBo} = \textrm{$\mathrm{adbo}$!}
+\]
+template:
+\[
+\mathtt{AdTpLg} = \textrm{$\mathrm{adlg}$!}
+\]
+template:
+\[
+\mathtt{AdTpSb} = \textrm{$\mathrm{adsb}$!}
+\]
+list:
+\[
+\mathrm{AdTpDescribed} = (\operatorname{scan}(\text{[] [a] []}, \mathtt{AdTpEm}),
+\operatorname{scan}(\text{2 ! y ! -7 !}, \mathtt{AdTpZz}),
+\operatorname{scan}(\text{x 12! x 123! x ab!}, \mathtt{AdTpVl}),
+\operatorname{scan}(\text{x! y! z! w! v!}, \mathtt{AdTpNa}),
+\operatorname{scan}(\text{x! y! z! w! v!}, \mathtt{AdTpNb}),
+\operatorname{scan}(\text{go go go ! go go stop ! hi hi hi ! hihihi !}, \mathtt{AdTpCt}),
+\operatorname{scan}(\text{1,2 ! 3 ! 4,5 ! a,b !}, \mathtt{AdTpIn}),
+\operatorname{scan}(\text{ab! 12! xy!}, \mathtt{AdTpBo}),
+\operatorname{scan}(\text{ab! 12! xy!}, \mathtt{AdTpLg}),
+\operatorname{scan}(\text{in! out!}, \mathtt{AdTpSb}))
+\]
+token:
+\[
+\mathrm{adnl}, \mathrm{adnw}, \mathrm{adml}
+\]
+describe:
+\[
+\mathrm{adnl} \in \textsf{Newline}
+\]
+describe:
+\[
+\mathrm{adnw} \in \textsf{Alpha}
+\]
+list:
+\[
+\mathrm{AdTpMix} = (\textsf{Int}, \text{,}, 2.5, \mathbb{Z})
+\]
+describe:
+\[
+\mathrm{adml} \in \mathrm{AdTpMix}_{\small{\bullet}}
+\]
+template:
+\[
+\mathtt{AdTpNl} = \textrm{$\mathrm{adnl}$$\mathrm{adnw}$}
+\]
+template:
+\[
+\mathtt{AdTpMx} = \textrm{$\mathrm{adml}$!}
+\]
+list:
+\[
+\mathrm{AdTpNewline} = (\operatorname{scan}(\mathrm{AdTpLines}, \mathtt{AdTpNl}),
+\operatorname{scan}(\text{12! ,! 2.5! -3! 1.5! x!}, \mathtt{AdTpMx}))
+\]
+token:
+\[
+\mathrm{adea}, \mathrm{adeb}, \mathrm{adgroup}, \mathrm{adbang}
+\]
+template:
+\[
+\mathtt{AdTpGroup} = \textrm{[ $\mathrm{adea}$ + $\mathrm{adeb}$ ]}
+\]
+template:
+\[
+\mathtt{AdTpSum} = \textrm{$\mathrm{adea}$ + $\mathrm{adeb}$}
+\]
+template:
+\[
+\mathtt{AdTpBang} = \textrm{$\mathrm{adeb}$!}
+\]
+evaluator:
+\[
+\mathsf{AdTpCalc} \colonequals \begin{tabular}{|l} \mathrm{adgroup} \prec \mathrm{adbang} \\ \hline \mathrm{adea} \in \textsf{Int} \\ \mathrm{adeb} \in \textsf{Int} \\ \mathrm{adgroup} \Rsh \mathrm{adea} + \mathrm{adeb} \\ \mathrm{adbang} \Rsh \mathrm{adeb} \\ \mathrm{adgroup} \Mapsto \mathtt{AdTpGroup} \\ \mathrm{adbang} \Mapsto \mathtt{AdTpBang} \end{tabular}
+\]
+list:
+\[
+\mathrm{AdTpRules} = (\operatorname{scan}(\text{1 + 2}, \mathtt{AdTpSum}),
+\operatorname{eval}(\mathsf{AdTpCalc}, \text{x [ 1 + 2 ] y}))
+\]
+describe:
+\[
+\mathsf{AdTpHi} \in \text{howdy}
+\]
+string:
+\[
+\mathrm{AdTpHowdy} = \text{howdy}
+\]
+list:
+\[
+\mathrm{AdTpIn} = ([\mathrm{AdTpHowdy} \in \mathsf{AdTpHi}],
+[\mathrm{AdTpHowdy} \ni \mathsf{AdTpHi}],
+[\mathsf{AdTpHi} \in \mathrm{AdTpHowdy}],
+[\mathsf{AdTpHi} \in \text{howdy}],
+[\mathsf{AdTpHi} \in \mathsf{AdTpHi}],
+[3 \in 3],
+[\text{ab} \ni \text{ab}],
+[\text{a} \in \text{abc}])
+\]
+list:
+\[
+\mathrm{AdTpEq} = ([\mathsf{AdTpHi} = \mathrm{AdTpHowdy}],
+[\mathrm{AdTpHowdy} = \mathsf{AdTpHi}],
+[\mathsf{AdTpHi} \neq \text{hi}],
+[\mathsf{AdTpHi} = \mathsf{AdTpHi}],
+[\mathsf{AdTpHi} \neq \mathsf{AdTpHi}])
+\]
+token:
+\[
+\mathrm{adra}, \mathrm{adrb}, \mathrm{adrB}
+\]
+describe:
+\[
+\mathrm{adrb} \in \bullet
+\]
+describe:
+\[
+\mathrm{adra} \in \bullet
+\]
+# \mathrm{adrB} can still be 2 \cdot \mathrm{adrC} even though \mathrm{adrC} is not used in a template itself
+# The headers in description/describe tables are for \operatorname{check} and don't need to name every token inside the table
+describe:
+\[
+\mathsf{AdTpRel} \colonequals \begin{tabular}{|l} {\mathrm{adra}, \mathrm{adrb}} \\ \hline \mathrm{adra} > \mathrm{adrb} \\ \mathrm{adrB} = 2 \mathrm{adrC} \end{tabular}
+\]
+describe:
+\[
+\mathrm{adrC} \in 3
+\]
+template:
+\[
+\mathtt{AdTpPair} = \textrm{[$\mathrm{adra}$-$\mathrm{adrb}$]}
+\]
+template:
+\[
+\mathtt{AdTpHello} = \textrm{hello$\mathrm{adrB}$}
+\]
+list:
+\[
+\mathrm{AdTpRelScan} = (\operatorname{scan}(\text{[9-6] [2-7]}, \mathtt{AdTpPair}),
+\operatorname{scan}(\text{hello6 hello7}, \mathtt{AdTpHello}))
+\]
+
+list:
+\[
+\mathrm{AdSpStats} = (\operatorname{variance}(\mathrm{AdStL}),
+\operatorname{Med}(\mathrm{AdStL}),
+\operatorname{Percentile}(\mathrm{AdStL}, 50),
+\operatorname{iqr}(\mathrm{AdStL}),
+\operatorname{cov}(\mathrm{AdStL}, \mathrm{AdStL}),
+\operatorname{Cor}(\mathrm{AdStL}, \mathrm{AdStL}),
+\operatorname{cor}(\mathrm{AdStL}, \mathrm{AdStL}),
+\operatorname{pearson}(\mathrm{AdStL}, \mathrm{AdStL}),
+\operatorname{spearman}(\mathrm{AdStL}, \mathrm{AdStL}),
+\operatorname{kendallA}(\mathrm{AdStL}, \mathrm{AdStL}),
+\operatorname{kendallB}(\mathrm{AdStL}, \mathrm{AdStL}),
+\operatorname{kendallC}(\mathrm{AdStL}, \mathrm{AdStL}))
+\]
+list:
+\[
+\mathrm{AdSpMatrices} = (\operatorname{null}(\mathbf{AdMtA}),
+\operatorname{nullspace}(\mathbf{AdMtA}),
+\operatorname{col}(\mathbf{AdMtA}),
+\operatorname{image}(\mathbf{AdMtA}),
+\operatorname{colspace}(\mathbf{AdMtA}),
+\operatorname{tr}(\mathbf{AdMtA}),
+\operatorname{dim}(\mathbf{AdMtA}),
+\operatorname{ker}(\mathbf{AdMtA}))
+\]
+
+list:
+\[
+\mathrm{AdRnL} = (10, 20, 30, 40, 50)
+\]
+list:
+\[
+\mathrm{AdRnT} = ((1, 2, 3), (4, 5, 6), (7, 8, 9))
+\]
+f64:
+\[
+\mathrm{AdRnA} = 2.0
+\]
+graph:
+\[
+\mathsf{AdRnG} = \bold{\lbrace} \overparen{4\colon1}\xrightarrow{2.9}\overparen{8\colon1},\overparen{5\colon1}\xrightarrow{\frac{3}{2}}\overparen{3\colon1} \bold{\rbrace}
+\]
+list:
+\[
+\mathrm{AdRnRuns} = (\mathrm{AdRnL}_{\small{\llbracket 2, 4 \rrbracket}},
+\mathrm{AdRnL}_{\small{\llbracket 3, 3 \rrbracket}},
+\mathrm{AdRnL}_{\small{\llbracket \mathrm{AdRnA}, \mathrm{AdRnA} + 2 \rrbracket}},
+\mathrm{AdRnT}_{\small{2}, \small{\llbracket 1, 2 \rrbracket}},
+\mathrm{AdRnT}_{\small{\llbracket 2, 3 \rrbracket}, \small{3}},
+\mathrm{AdRnT}_{\small{\llbracket 1, 2 \rrbracket}, \small{\llbracket 2, 3 \rrbracket}},
+\mathds{E}(\mathrm{AdRnL}_{\small{\llbracket 1, 5 \rrbracket}}),
+\mathsf{AdRnG}_{\overbrack{\llbracket 1, 2 \rrbracket}})
+\]
+list:
+\[
+\mathrm{AdRnPh} = (\lbrace \mathrm{AdRnT}_{\small{idx}, \small{\llbracket 1, 2 \rrbracket}} \rbrace,
+\lbrace \mathrm{AdRnT}_{\small{\llbracket 2, 3 \rrbracket}, \small{idx2}} \rbrace,
+\lbrace \mathrm{AdRnT}_{\small{idx3}, \small{\llbracket 2, 3 \rrbracket}} \mid \mathrm{AdRnT}_{\small{idx3}, \small{1}} > 2 \rbrace,
+\lbrace \mathds{E}(\mathrm{AdRnT}_{\small{idx4}, \small{\llbracket 1, 2 \rrbracket}}) \rbrace)
+\]
+list:
+\[
+\mathrm{AdRnTogether} = (\mathrm{AdRnL}_{\small{\bold{[}\llbracket 1, 3 \rrbracket, \llbracket 5, 5 \rrbracket\bold{]}}},
+\mathrm{AdRnL}_{\small{\bold{[}\llbracket 5, 5 \rrbracket, \llbracket 1, 3 \rrbracket\bold{]}}},
+\mathrm{AdRnL}_{\small{\bold{[}\llbracket 2, 3 \rrbracket\bold{]}}},
+\lbrace \mathrm{AdRnT}_{\small{idx}, \small{\bold{[}\llbracket 1, 1 \rrbracket, \llbracket 3, 3 \rrbracket\bold{]}}} \rbrace)
+\]
+list:
+\[
+\mathrm{AdRnR} = ((1, 2, 3), (4, 5))
+\]
+list:
+\[
+\mathrm{AdRnM} = (7, 8)
+\]
+list:
+\[
+\mathrm{AdRnMiss} = (\lbrace \mathrm{AdRnR}_{\small{idx}, \small{3}} \rbrace,
+\lbrace \mathrm{AdRnR}_{\small{idx2}, \small{\llbracket 1, 3 \rrbracket}} \rbrace,
+\lbrace \mathrm{AdRnM}_{\small{idx3}}, \mathrm{AdRnM}_{\small{idx7}=5} \rbrace,
+\bold{(} \mathrm{AdRnM}_{\small{idx5}} + \mathrm{AdRnM}_{\small{idx8}=5} \bold{)})
+\]
+function(int).int:
+\[
+\mathrm{AdCmF}(\mathit{adcmx}) = 2 \cdot \mathit{adcmx} + 1
+\]
+function(list).list:
+\[
+\mathrm{AdCmStep}(\mathrm{AdCmV}) = (\mathrm{AdCmV}_{\small{2}}, \mathrm{AdCmV}_{\small{1}} + \mathrm{AdCmV}_{\small{2}})
+\]
+function(f64).f64:
+\[
+\mathrm{AdCmCos}(\mathit{adcmy}) = \cos(\mathit{adcmy})
+\]
+int:
+\[
+\mathrm{AdCmZero} = 0
+\]
+list:
+\[
+\mathrm{AdCmL} = (1, 2, 3)
+\]
+list:
+\[
+\mathrm{AdCmIter} = (\mathrm{AdCmF}^{\circ 3}(1),
+\mathrm{AdCmF}^{\circ \mathrm{AdCmZero}}(1),
+\mathrm{AdCmF}^{\circ 3.0}(1),
+\mathrm{AdCmF}^{\circ 2}\llparenthesis \mathrm{AdCmL} \rrparenthesis,
+\lbrace \mathrm{AdCmF}^{\circ \mathrm{AdCmL}_{\small{idx}}}(\mathrm{AdCmL}_{\small{idx}}) \rbrace,
+\mathrm{AdCmStep}^{\circ 10}((0, 1)),
+\mathrm{AdCmCos}^{\circ 100}(1.0))
+\]
+describe:
+\[
+\mathit{adtvs} \in \textsf{String}
+\]
+describe:
+\[
+\mathit{adtvg} \in \textsf{Graph}
+\]
+describe:
+\[
+\mathit{adtvb} \in \textsf{Bool}
+\]
+describe:
+\[
+\mathit{adtvd} \in \textsf{Distribution}
+\]
+describe:
+\[
+\mathit{adtvl} \in \textsf{List}
+\]
+describe:
+\[
+\mathit{adtvy} \in \textsf{System}
+\]
+describe:
+\[
+\mathit{adtvo} \in \textsf{Originator}
+\]
+template:
+\[
+\mathtt{AdTvS} = \textrm{$\mathit{adtvs}$}
+\]
+template:
+\[
+\mathtt{AdTvSAfter} = \textrm{x $\mathit{adtvs}$}
+\]
+template:
+\[
+\mathtt{AdTvG} = \textrm{$\mathit{adtvg}$}
+\]
+template:
+\[
+\mathtt{AdTvB} = \textrm{$\mathit{adtvb}$}
+\]
+list:
+\[
+\mathrm{AdTvTypes} = ([\mathit{adtvs} \in \textsf{String}],
+[\mathit{adtvg} \in \textsf{Graph}],
+[\mathit{adtvb} \in \textsf{Bool}],
+[\mathit{adtvd} \in \textsf{Distribution}],
+[\mathit{adtvl} \in \textsf{List}],
+[\mathit{adtvy} \in \textsf{System}],
+[\mathit{adtvo} \in \textsf{Originator}],
+\operatorname{scan}(\text{hello there}, \mathtt{AdTvS}),
+\operatorname{scan}(\text{x hello}, \mathtt{AdTvSAfter}),
+\operatorname{scan}(\text{hello there}, \mathtt{AdTvG}),
+\operatorname{scan}(\text{true}, \mathtt{AdTvB}))
+\]
+list:
+\[
+\mathrm{AdTvList} = ([\mathrm{AdCmL} \in \textsf{List}],
+[\emptyset \in \textsf{List}],
+[\begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix} \in \textsf{List}],
+[(7) \in \textsf{List}],
+[7 \in \textsf{List}],
+[\text{ab} \in \textsf{List}])
+\]
+graph:
+\[
+\mathsf{AdTvH} = \bold{\lbrace} \overparen{4\colon1}\xrightarrow{2.9}\overparen{\text{x}\colon1} \bold{\rbrace}
+\]
+describe:
+\[
+\mathrm{AdTvInts} \colonequals \begin{tabular}{|l} \mathit{adtvq} \\ \hline \mathit{adtvq} \in \textsf{List} \\ (\left.(\#(\mathit{adtvq}) \leq 3)\right|_{\mathit{adtvq}\colon\textsf{List}}) \\ (\left.\bold{(}\mathit{adtvq}_{\small{idx}} \in \textsf{Int}\bold{)}\right|_{\mathit{adtvq}\colon\textsf{List}}) \end{tabular}
+\]
+describe:
+\[
+\mathrm{AdTvIntNodes} \colonequals \begin{tabular}{|l} \mathit{adtvn} \\ \hline \mathit{adtvn} \in \textsf{Graph} \\ (\left.\bold{(}\mathit{adtvn}_{\underparen{node}} \in \textsf{Int}\bold{)}\right|_{\mathit{adtvn}\colon\textsf{Graph}}) \end{tabular}
+\]
+describe:
+\[
+\mathrm{AdTvSized} \colonequals \begin{tabular}{|l} \mathit{adtvr}, \mathit{adtvc} \\ \hline (\left.(\#(\mathit{adtvr}) = \mathit{adtvc})\right|_{\mathit{adtvr}\colon\textsf{List}, \mathit{adtvc}\colon\textsf{Int}}) \end{tabular}
+\]
+list:
+\[
+\mathrm{AdTvCheck} = (\operatorname{check}(\mathrm{AdTvInts}, (1, 2), (1, 2, 3, 4), 7, (1, \text{x}), \emptyset),
+\operatorname{check}(\mathrm{AdTvIntNodes}, \mathsf{AdRnG}, \mathsf{AdTvH}, 5),
+\operatorname{check}(\mathrm{AdTvSized}, ((1, 2), 2), ((1, 2), 3)))
+\]
+list:
+\[
+\mathrm{AdGpP} = ((1, 2), (3, 4))
+\]
+list:
+\[
+\mathrm{AdGpL} = (1, 5, 2, 7)
+\]
+describe:
+\[
+\mathit{adgpx} \in (\text{x} \merge \text{x})
+\]
+describe:
+\[
+\mathit{adgpf} \in \textsf{Float}
+\]
+describe:
+\[
+\mathit{adgpf} \in \textsf{Alone}
+\]
+describe:
+\[
+\mathit{adgph} \in (\textsf{Float} \merge \textsf{Word})
+\]
+template:
+\[
+\mathtt{AdGpX} = \textrm{$\mathit{adgpx}$!}
+\]
+template:
+\[
+\mathtt{AdGpF} = \textrm{$\mathit{adgpf}$}
+\]
+template:
+\[
+\mathtt{AdGpH} = \textrm{$\mathit{adgph}$}
+\]
+list:
+\[
+\mathrm{AdGpShown} = (\operatorname{scan}(\text{x! xx!}, \mathtt{AdGpX}),
+\lbrace \mathrm{AdGpP}_{\small{idx3}, \small{idx4}} \mid \lnot(\lbrace \mathrm{AdGpP}_{\small{idx3}, \small{idx4}} \rbrace \ni 4) \rbrace,
+\lbrace \mathrm{AdGpL}_{\small{idx5}} \mid \lnot(\lbrace \mathrm{AdGpL}_{\small{idx5}} \rbrace \ni 5) \rbrace,
+\operatorname{scan}(\text{2 2.0 2. .5 -3.25 1.5e3 7}, \mathtt{AdGpF}),
+\operatorname{scan}(\text{e1.2.3 a2.5}, \mathtt{AdGpH}))
+\]
+
+describe:
+\[
+\mathrm{AdLaPos} \colonequals \begin{tabular}{|l} {\mathrm{AdLaN}, \mathrm{AdLaM}} \\ \hline [\mathrm{AdLaN} > 0] \mapsto (\mathrm{AdLaM} > \mathrm{AdLaN}) \end{tabular}
+\]
+
+token:
+\[
+\mathrm{AdLaBody}, \mathrm{AdLaPr}, \mathrm{AdLaStrip}, \mathrm{AdLaPairs}
+\]
+describe:
+\[
+\mathrm{AdLaBody} \in \bullet
+\]
+template:
+\[
+\mathtt{AdLaAngleT} = \textrm{<$\mathrm{AdLaBody}$>}
+\]
+template:
+\[
+\mathtt{AdLaPairT} = \textrm{$\mathrm{AdLaPr}$}
+\]
+describe:
+\[
+\mathrm{AdLaPr} \in \text{aa}
+\]
+evaluator:
+\[
+\mathsf{AdLaPlain} \colonequals \begin{tabular}{|l} (\mathrm{AdLaStrip} \rightarrowtriangle \mathrm{AdLaPairs}) \\ \hline \mathrm{AdLaStrip} \Mapsto \mathtt{AdLaAngleT} \\ \mathrm{AdLaPairs} \Mapsto \mathtt{AdLaPairT} \\ \mathrm{AdLaStrip} \Rsh \text{#} \forall \mathrm{AdLaPr} \end{tabular}
+\]
+evaluator:
+\[
+\mathsf{AdLaWin} \colonequals \begin{tabular}{|l} (\mathrm{AdLaStrip} \rightarrowtriangle \mathrm{AdLaPairs}) \\ \hline \mathrm{AdLaStrip} \Mapsto \mathtt{AdLaAngleT} \\ \mathrm{AdLaPairs}_{1}^{2} \Mapsto \mathtt{AdLaPairT} \\ \mathrm{AdLaStrip} \Rsh \text{#} \forall \mathrm{AdLaPr} \end{tabular}
+\]
+
+token:
+\[
+\mathrm{AdLaA}, \mathrm{AdLaSp}, \mathrm{AdLaB}
+\]
+describe:
+\[
+\mathrm{AdLaA} \in \textsf{Int}
+\]
+describe:
+\[
+\mathrm{AdLaSp} \in \textsf{Space}
+\]
+describe:
+\[
+\mathrm{AdLaB} \in \textsf{Int}
+\]
+template:
+\[
+\mathtt{AdLaSpT} = \textrm{$\mathrm{AdLaA}$$\mathrm{AdLaSp}$$\mathrm{AdLaB}$}
+\]
+
+list:
+\[
+\mathrm{AdLaShown} = (\operatorname{check}(\mathrm{AdLaPos}, (1, 2), (1, 0), (-1, -5)),
+\operatorname{eval}(\mathsf{AdLaPlain}, \text{x<aaaa>y}), \operatorname{eval}(\mathsf{AdLaWin}, \text{x<aaaa>y}),
+\operatorname{scan}(\text{12 34}, \mathtt{AdLaSpT}))
+\]
+
+list:
+\[
+\mathtt{constructgraphlist}=\bold{(} \bold{\lbrace} \overparen{\mathit{conslist1}_{\small{idx}}:\begin{cases}{1} & \operatorname{if} {\mathit{conslist1}_{\small{idx}}<7} \\ {2} & \operatorname{otherwise}\end{cases}}\xrightarrow{\mathit{conslist2}_{\small{idx}}\div3}\overparen{\mathit{conslist2}_{\small{idx2}}:\begin{cases}{1} & \operatorname{if} {\mathit{conslist2}_{\small{idx2}}>20} \\ {4} & \operatorname{otherwise}\end{cases}} \bold{\rbrace} \bold{)}
+\]
+list:
+\[
+\mathit{conslist1}=(5,6,7,8)
+\]
+list:
+\[
+\mathit{conslist2}=(10,20,30,40)
+\]
+graph:
+\[
+\mathbf{constructedgraph}=\biguplus_{\mathbf{\mathsf{\Kappa}}=1}^{\#(\mathtt{constructgraphlist})}(\mathtt{constructgraphlist}_{\small{\mathbf{\mathsf{\Kappa}}}})
+\]
+# Complicated emoji like the second one here might not always be visible in the output area but should still be able to be highlighted and copied
+# \textsf{CharCount} still counts these as a single character
+# Directly using templates as outputs (or as part of an output) either shows the name of the template or "NoNameTemplate"
+template:
+\[
+\mathbf{Ushowcase}=\textrm{$\mathnormal{U+1F468 \shortmid U+200D \shortmid U+1F469 \shortmid U+200D \shortmid U+1F467}$}
+\]
+# Integers alongside fractions are always seen as multiplication rather than addition
+# Both of these are equal to 1.0
+list:
+\[
+\mathsf{nomixedfrac}=(3\frac{1}{3},\frac{1}{3}3)
+\]
+string:
+\[
+\mathfrak{newlineteststring}=\text{hello
+hi
+greetings}
+\]
+token:
+\[
+\mathtt{wFinv}, \mathtt{nFinv}, \mathrm{FinvBar}
+\]
+describe:
+\[
+\mathtt{wFinv} \in \textsf{Alpha}
+\]
+describe:
+\[
+\mathtt{nFinv} \in \textsf{Hex}
+\]
+describe:
+\[
+\mathtt{nFinv} \in \Finv(\mathtt{wFinv})
+\]
+template:
+\[
+\mathtt{TFinv} = \textrm{[$\mathtt{wFinv}$:$\mathtt{nFinv}$]}
+\]
+description:
+\[
+\mathrm{GFinv} \colonequals \begin{tabular}{|l} \mathrm{FinvBar} \\ \hline \left. \mathrm{FinvBar} \in \Finv(\mathtt{wFinv}) \right|_{\mathrm{FinvBar}\colon\textcircled{t}} \end{tabular}
+\]
+output.show:
+\[
+P_{\small{idx},\small{3}}, A, w, h, \mathfrak{Scan1}, \mathsf{TranslateTempList}, \mathfrak{Graph1}, \mathrm{XiTail}, \mathit{chi2}, \operatorname{sample}(\mathrm{lam}, 3), \mathrm{OdeRun}, 1, g, u, y, x, k, v, o, S, \mathtt{b}, \mathscr{J}, \mathrm{f}, \mathfrak{E}, \mathbf{\delta}, \mathrm{B}, \mathfrak{m}, \bold{(} \operatorname{translate}(\mathbf{\varkappa}_{\small{idx}},\mathit{N}) \bold{)}, \mathbf{\textdbend}, \lbrace \mathsf{p}_{\small{idx},(\underparen{node} \notin (7\mathbb{Z})),\underparen{node2},(\overbrack{weight}<3)} \mid \mathsf{p}_{\small{idx},\underparen{node},\underparen{node2}} \neq 5 \rbrace, \mathfrak{k}, \mathfrak{V}, \mathit{\Chi}, \mathit{\Kappa}, \operatorname{eval}(\mathit{MiniCalc}, \mathtt{stringtest}), \operatorname{eval}(\mathsf{LangScanTest}, \mathsf{LangScanTestString}), \operatorname{eval}(\mathsf{LangScanTest}, \mathsf{LangScanTestString}), \mathrm{savetest}, \mathsf{TranslateTempList2}_{\small{idx}}, \lbrace \operatorname{scan}(\lbrace \lbrace((\text{a2},\text{a5},\text{a8}),(\text{a2},\text{a9},\text{a8}),(\text{a2},\text{a5},\text{a10}))_{\small{idx},\small{idx2}}\rbrace_{\small{idx3}}, \iota{9}_{\small{idx3}} \rbrace_{\small{idx3},\small{1}},\mathrm{WordIntTemp})_{\small{idx3}} \rbrace, \operatorname{scan}(\text{a2 a3 a1 y 7 8 [1,5,,,,,,,,q]},\mathrm{WordIntTemp}), \operatorname{scan}(\mathsf{LangScanTestString},\mathrm{WordIntTemp}), \operatorname{revscan}(\text{a2 a3 a1 y 7 8 [1,5,,,,,,,,q]},\mathrm{WordIntTemp}), \mathtt{AlphaScan}, \mathit{result1}, \mathit{result2}, \mathit{result3}, \mathit{result4}, \mathit{result5}, (\mathbf{Func1}(\mathsf{an\,\,int}, \mathsf{a\,\,float})), (\operatorname{check}(\mathtt{\Gamma\,\,Test\,\,Def},(\mathsf{a\,\,float},\mathsf{an\,\,int}))), \mathit{varX}, \mathit{medX}, \mathit{modeX}, \mathit{p50}, \mathit{p90}, \mathit{iqrX}, \mathit{skewX}, \mathit{kurtX}, \mathit{meanX}, \mathit{zX}, \mathit{varHigh}, \mathit{nHigh}, \mathit{covXY}, \mathit{rXY}, \mathit{rXYd}, \mathit{rhoXY}, \mathit{tauA}, \mathit{tauB}, \mathit{tauC}, \mathit{pXY}, \mathit{chi1}, \mathit{fstat}, \mathit{fsmall}, \mathit{pillai}, \mathit{npdf0}, \mathit{ncdf0}, \mathit{ncdf12}, \mathit{updf}, \mathit{updf2}, \mathit{ecdf}, \mathit{draw1}, \mathrm{draws}, \mathit{pick1}, \mathrm{pick3}, \mathrm{noisedraws}, \mathit{prHigh}, \mathit{prCond}, \mathit{prZero}, \mathbf{LinAeye}, \mathrm{LinAcross}, \mathbf{LinAinv}, \mathrm{LinAsol}, \mathbf{LinAker}, \mathrm{LinArank}, \mathrm{LinAproj}, \mathbf{LinArref}, \mathscr{LinAplane}, \mathrm{SetOpCap}, \mathrm{SetOpCup}, \mathrm{SetOpUplus}, \mathrm{SetOpDiff}, \mathrm{SetOpSqcap}, \mathrm{SetOpSub}, \mathrm{SetOpSubEq}, \mathrm{SetOpSup}, \mathrm{SetOpSupEq}, \mathrm{SetOpSupStrict}, \mathbf{ElemWOut}, \mathrm{NumDomInt}, \mathrm{NumDomNat}, \mathrm{NumDomReal}, \mathrm{NumDomRat}, \mathrm{FileIOTsvBack}, \mathrm{FileIOTxtBack}, \mathrm{FileIOJsonBack}, \mathrm{BigOpSum}, \mathrm{BigOpProd}, \mathrm{BigOpPartial}, \mathrm{BigOpNested}, \mathrm{BigOpFiltered}, \mathrm{BigOpVee}, \mathrm{BigOpWedge}, \mathrm{BigOpOplus}, \mathrm{BigOpUplus}, \mathbf{BigOpOdot}, \mathbf{BigOpOtimes}, \mathrm{NumDomWhole},
+\lbrace ((1,2),(3,4),(5,6))_{\small{idx}} \rbrace, \lbrace ((1,2),(3,4),(5,6))_{\small{idx}} \rbrace_{\small{idx}}, \lbrace ((1,2),(3,4),(5,6))_{\small{idx},\small{idx2}} \rbrace_{\small{idx}}, \lbrace ((1,2),(3,4),(5,6))_{\small{idx},\small{idx2}} \rbrace_{\small{idx2}}, \lbrace ((1,2),(3,4),(5,6))_{\small{idx},\small{idx2}} \mid ((1,2),(3,4),(5,6))_{\small{idx},\small{idx2}} \neq 2 \rbrace_{\small{idx}},
+\lbrace ((1,2),(3,4),(5,6))_{\small{idx},\small{idx2}}, ((2,3),(1,4),(5,6))_{\small{idx},\small{idx2}} \mid ((1,2),(3,4),(5,6))_{\small{idx},\small{idx2}} \neq 2 \rbrace_{\small{idx}}, \mathrm{AlF}, \mathrm{AlG}, \mathrm{AlI}, \mathrm{AlScaled}, \mathrm{MxPrecA}, \mathrm{MxPrecB}, \mathrm{MxPow}, \mathrm{MxNegSq}, \mathrm{MxFrac}, \mathrm{MxSqrt}, \mathrm{MxCubeRt}, \mathrm{MxMod}, \mathrm{MxFact}, \mathrm{MxNegFact}, \mathrm{MxBinom}, \mathrm{MxFloor}, \mathrm{MxFloorI}, \mathrm{MxCeil}, \mathrm{MxRoundUp}, \mathrm{MxRoundNeg}, \mathrm{MxAbs}, \mathrm{MxTrig}, \mathrm{MxLnExp}, \mathrm{MxLog}, \mathrm{MxIota}, \mathrm{MxCard}, \mathrm{MxMax}, \mathrm{MxMin}, \mathrm{MxArgMax}, \mathrm{MxArgMin}, \mathrm{MxNegElem}, \mathrm{MxAddLists}, \mathrm{MxHypV}, \mathrm{MxSgnV}, \mathrm{MxStr}, \mathrm{MxProjA}, \mathrm{MxProjB}, \mathrm{LgAnd}, \mathrm{LgOr}, \mathrm{LgXor}, \mathrm{LgNot}, \mathrm{LgLeq}, \mathrm{LgGeq}, \mathrm{LgNeq}, \mathrm{LgChain}, \mathrm{LgChainF}, \mathrm{LgPrec}, \mathrm{LgSucceq}, \mathrm{LgStrEq}, \mathrm{LgIn}, \mathrm{LgNotin}, \mathrm{LgNi}, \mathrm{LgEven}, \mathrm{LgOdd}, \mathrm{LgZ}, \mathrm{LgZF}, \mathrm{LgTypeF}, \mathrm{LgTypeI}, \mathrm{LgTypeI2}, \mathrm{LgInText}, \mathrm{LgSub}, \mathrm{LgSubSelf}, \mathrm{LgSubEq}, \mathrm{LgSup}, \mathrm{LgSupSelf}, \mathrm{LgSupEq}, \lbrace \mathrm{BrL}_{\small{idx}} \mid \mathrm{BrL}_{\small{idx}} > 2 \rbrace, \lbrace \mathrm{BrL}_{\small{idx}}, \mathrm{BrM}_{\small{idx}} \rbrace, \lbrace \mathrm{BrL}_{\small{idx}}, \mathrm{BrM}_{\small{idx2}} \rbrace, \lbrace \mathrm{BrL}_{\small{idx}}, \mathrm{BrM}_{\small{idx}} \mid \mathrm{BrL}_{\small{idx}} > 2 \rbrace, \lbrace \mathrm{BrL}_{\small{idx}}, \mathrm{BrM}_{\small{idx2}} \mid \mathrm{BrL}_{\small{idx}} > 2 \rbrace, \lbrace \mathrm{BrQ}_{\small{idx},\small{idx2}} \mid \mathrm{BrQ}_{\small{idx},\small{idx2}} \neq 2 \rbrace, \lbrace \mathrm{BrQ}_{\small{idx},\small{idx2}} \mid \mathrm{BrQ}_{\small{idx},\small{idx2}} \neq 2 \rbrace_{\small{idx}}, \lbrace \mathrm{BrQ}_{\small{idx},\small{idx2}} \rbrace, \lbrace \mathrm{BrL}_{(\small{idx} > 2)} \rbrace, \lbrace \mathrm{BrL}_{(\small{idx2}=\small{idx}+1)} \rbrace, \bold{(} \mathrm{BrL}_{\small{idx}} + \mathrm{BrM}_{\small{idx2}} \bold{)}, \lbrace \mathrm{BrL}_{\small{idx}} \mid 1 < 2 \rbrace, \mathrm{TkPairScan}, \mathrm{TkNotDogScan}, \mathrm{TkOpScan}, \mathrm{TkSumScan}, \mathrm{TkBack}, \mathit{IntSingle}, \mathrm{PmSqD}, \mathrm{PmSqDD}, \mathrm{PmSqTick}, \mathrm{PmCubeD3}, \mathrm{PmSinD}, \mathrm{PmCosDD}, \mathrm{PmProdD}, \mathrm{PmProdDD}, \mathrm{PmPQD}, \mathrm{PmPQDD}, \mathrm{PmVecD}, \mathrm{PmMapD}, \mathrm{PmDotD}, \mathrm{SysGrowRun}, \mathrm{SysDecayRK4}, \mathrm{SysDecayRadau}, \mathrm{SysDecayLoose}, \mathrm{SysDecayDop}, \mathrm{SysSim}, \mathrm{SysSimSwap}, \mathrm{SysToggleDop}, \mathrm{SysToggleRadau}, \mathrm{SysChainRK4}, \mathrm{SysChainRadau}, \mathrm{SysChainDop}, \mathrm{SysGatherRun}, \mathrm{SysRampRun}, \mathrm{SysRatesRun}, \mathrm{SysGenesRun}, \mathrm{SysRobertsonRun}, \mathrm{SysSimU}, \mathrm{CsvBack}, \mathrm{CsvComma}, \mathrm{CsvQuotes}, \mathrm{CsvZeros}, \mathrm{VcfBack}, \mathrm{VcfPos}, \mathrm{TrBefore}, \mathrm{TrInner}, \mathrm{TrNever}, \mathrm{TrCall}, \mathrm{TrCall2}, \mathrm{TxPlain}, \mathrm{TxFromFile}, \mathrm{TxMade}, \mathrm{TxBrackets}, \mathrm{TxArithEval}, \mathrm{TxArithRec}, \mathrm{TxAdderEval}, \mathrm{TxAdderRec}, \mathrm{TxPlain2}, \mathrm{TxPlainMade}, \mathrm{TxAddRows}, \mathrm{TxEmpty}, \#(\mathrm{TxEmpty}), \varnothing,
+\mathrm{AdHdShown},
+\mathrm{AdNmShown},
+\mathrm{AdArNums}, \mathrm{AdArTrig}, \mathrm{AdArLogs}, \mathrm{AdArCalls},
+\mathrm{AdLgRel}, \mathrm{AdLgTypes}, \mathrm{AdLgStatements}, \mathrm{AdCdShown},
+\mathrm{AdSoBig}, \mathrm{AdSoCalls}, \mathrm{AdSoValid},
+\mathrm{AdLmShown}, \mathrm{AdLmWhole},
+\mathrm{AdDvShown},
+\mathrm{AdInShown}, \mathrm{AdInMethods},
+\mathrm{AdMtProducts}, \mathrm{AdMtOther}, \mathrm{AdMtNorms}, \mathrm{AdMtFuncs}, \mathrm{AdMtIn},
+\mathrm{AdGrPaths}, \mathrm{AdGrSets}, \mathrm{AdGrPositions}, \mathrm{AdGrLists},
+\mathrm{AdSyRuns},
+\mathrm{AdStMeans},
+\mathrm{AdTpTypes}, \mathrm{AdTpUnshared}, \mathrm{AdTpDescribed}, \mathrm{AdTpNewline}, \mathrm{AdTpRules}, \mathrm{AdTpIn}, \mathrm{AdTpEq}, \mathrm{AdTpRelScan},
+\mathrm{AdSpStats}, \mathrm{AdSpMatrices},
+\mathrm{AdRnRuns}, \mathrm{AdRnPh}, \mathrm{AdRnTogether}, \mathrm{AdRnMiss}, \mathrm{AdCmIter},
+\mathrm{AdTvTypes}, \mathrm{AdTvList}, \mathrm{AdTvCheck}, \mathrm{AdGpShown},
+\mathrm{AdLaShown},
+\mathbf{constructedgraph},\operatorname{translate}(\emptyset,\mathbf{Ushowcase}),\operatorname{translate}(\emptyset,\textrm{$\mathnormal{U+00E9}$}),\mathsf{nomixedfrac},\mathfrak{newlineteststring},
+\operatorname{scan}(\text{[ab:12] [ab:cd] [ab:f9]}, \mathtt{TFinv}),\operatorname{check}(\mathrm{GFinv}, \mathtt{nFinv}, \mathtt{wFinv}, \text{12})
+\]

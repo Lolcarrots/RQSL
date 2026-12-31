@@ -1,0 +1,5 @@
+##fileformat=VCFv4.2
+##source=rqsltest
+#CHROM	POS	ID	REF	ALT
+chr1	100	rs1	A	G
+chr1	250	rs2	T	C
